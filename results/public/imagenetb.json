@@ -1,0 +1,1427 @@
+{
+  "labels": [
+    "jay",
+    "ptarmigan",
+    "ruffed grouse",
+    "wallaby",
+    "flatworm",
+    "borzoi",
+    "Norwegian elkhound",
+    "Chesapeake Bay retriever",
+    "German short-haired pointer",
+    "clumber",
+    "Bernese mountain dog",
+    "dingo",
+    "dhole",
+    "African hunting dog",
+    "Arctic fox",
+    "croquet ball",
+    "electric locomotive",
+    "garbage truck",
+    "streetcar",
+    "trolleybus"
+  ],
+  "rows": [
+    {
+      "id": "ILSVRC2012_val_00009535",
+      "label": 0,
+      "group": "n01580077",
+      "mask": "data/imb/masks/n01580077/ILSVRC2012_val_00009535.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01580077/ILSVRC2012_val_00009535.JPEG",
+        "Texture": "data/imb/Texture/n01580077/ILSVRC2012_val_00009535.JPEG",
+        "color": "data/imb/color/n01580077/ILSVRC2012_val_00009535.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01580077/ILSVRC2012_val_00009535.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01580077/ILSVRC2012_val_00009535.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00046280",
+      "label": 0,
+      "group": "n01580077",
+      "mask": "data/imb/masks/n01580077/ILSVRC2012_val_00046280.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01580077/ILSVRC2012_val_00046280.JPEG",
+        "Texture": "data/imb/Texture/n01580077/ILSVRC2012_val_00046280.JPEG",
+        "color": "data/imb/color/n01580077/ILSVRC2012_val_00046280.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01580077/ILSVRC2012_val_00046280.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01580077/ILSVRC2012_val_00046280.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00045062",
+      "label": 0,
+      "group": "n01580077",
+      "mask": "data/imb/masks/n01580077/ILSVRC2012_val_00045062.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01580077/ILSVRC2012_val_00045062.JPEG",
+        "Texture": "data/imb/Texture/n01580077/ILSVRC2012_val_00045062.JPEG",
+        "color": "data/imb/color/n01580077/ILSVRC2012_val_00045062.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01580077/ILSVRC2012_val_00045062.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01580077/ILSVRC2012_val_00045062.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00041308",
+      "label": 0,
+      "group": "n01580077",
+      "mask": "data/imb/masks/n01580077/ILSVRC2012_val_00041308.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01580077/ILSVRC2012_val_00041308.JPEG",
+        "Texture": "data/imb/Texture/n01580077/ILSVRC2012_val_00041308.JPEG",
+        "color": "data/imb/color/n01580077/ILSVRC2012_val_00041308.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01580077/ILSVRC2012_val_00041308.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01580077/ILSVRC2012_val_00041308.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00023945",
+      "label": 0,
+      "group": "n01580077",
+      "mask": "data/imb/masks/n01580077/ILSVRC2012_val_00023945.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01580077/ILSVRC2012_val_00023945.JPEG",
+        "Texture": "data/imb/Texture/n01580077/ILSVRC2012_val_00023945.JPEG",
+        "color": "data/imb/color/n01580077/ILSVRC2012_val_00023945.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01580077/ILSVRC2012_val_00023945.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01580077/ILSVRC2012_val_00023945.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00000860",
+      "label": 1,
+      "group": "n01796340",
+      "mask": "data/imb/masks/n01796340/ILSVRC2012_val_00000860.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01796340/ILSVRC2012_val_00000860.JPEG",
+        "Texture": "data/imb/Texture/n01796340/ILSVRC2012_val_00000860.JPEG",
+        "color": "data/imb/color/n01796340/ILSVRC2012_val_00000860.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01796340/ILSVRC2012_val_00000860.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01796340/ILSVRC2012_val_00000860.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00036179",
+      "label": 1,
+      "group": "n01796340",
+      "mask": "data/imb/masks/n01796340/ILSVRC2012_val_00036179.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01796340/ILSVRC2012_val_00036179.JPEG",
+        "Texture": "data/imb/Texture/n01796340/ILSVRC2012_val_00036179.JPEG",
+        "color": "data/imb/color/n01796340/ILSVRC2012_val_00036179.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01796340/ILSVRC2012_val_00036179.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01796340/ILSVRC2012_val_00036179.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00037119",
+      "label": 1,
+      "group": "n01796340",
+      "mask": "data/imb/masks/n01796340/ILSVRC2012_val_00037119.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01796340/ILSVRC2012_val_00037119.JPEG",
+        "Texture": "data/imb/Texture/n01796340/ILSVRC2012_val_00037119.JPEG",
+        "color": "data/imb/color/n01796340/ILSVRC2012_val_00037119.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01796340/ILSVRC2012_val_00037119.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01796340/ILSVRC2012_val_00037119.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00048825",
+      "label": 1,
+      "group": "n01796340",
+      "mask": "data/imb/masks/n01796340/ILSVRC2012_val_00048825.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01796340/ILSVRC2012_val_00048825.JPEG",
+        "Texture": "data/imb/Texture/n01796340/ILSVRC2012_val_00048825.JPEG",
+        "color": "data/imb/color/n01796340/ILSVRC2012_val_00048825.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01796340/ILSVRC2012_val_00048825.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01796340/ILSVRC2012_val_00048825.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00013641",
+      "label": 1,
+      "group": "n01796340",
+      "mask": "data/imb/masks/n01796340/ILSVRC2012_val_00013641.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01796340/ILSVRC2012_val_00013641.JPEG",
+        "Texture": "data/imb/Texture/n01796340/ILSVRC2012_val_00013641.JPEG",
+        "color": "data/imb/color/n01796340/ILSVRC2012_val_00013641.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01796340/ILSVRC2012_val_00013641.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01796340/ILSVRC2012_val_00013641.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00043241",
+      "label": 2,
+      "group": "n01797886",
+      "mask": "data/imb/masks/n01797886/ILSVRC2012_val_00043241.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01797886/ILSVRC2012_val_00043241.JPEG",
+        "Texture": "data/imb/Texture/n01797886/ILSVRC2012_val_00043241.JPEG",
+        "color": "data/imb/color/n01797886/ILSVRC2012_val_00043241.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01797886/ILSVRC2012_val_00043241.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01797886/ILSVRC2012_val_00043241.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00033167",
+      "label": 2,
+      "group": "n01797886",
+      "mask": "data/imb/masks/n01797886/ILSVRC2012_val_00033167.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01797886/ILSVRC2012_val_00033167.JPEG",
+        "Texture": "data/imb/Texture/n01797886/ILSVRC2012_val_00033167.JPEG",
+        "color": "data/imb/color/n01797886/ILSVRC2012_val_00033167.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01797886/ILSVRC2012_val_00033167.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01797886/ILSVRC2012_val_00033167.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00035521",
+      "label": 2,
+      "group": "n01797886",
+      "mask": "data/imb/masks/n01797886/ILSVRC2012_val_00035521.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01797886/ILSVRC2012_val_00035521.JPEG",
+        "Texture": "data/imb/Texture/n01797886/ILSVRC2012_val_00035521.JPEG",
+        "color": "data/imb/color/n01797886/ILSVRC2012_val_00035521.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01797886/ILSVRC2012_val_00035521.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01797886/ILSVRC2012_val_00035521.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00042038",
+      "label": 2,
+      "group": "n01797886",
+      "mask": "data/imb/masks/n01797886/ILSVRC2012_val_00042038.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01797886/ILSVRC2012_val_00042038.JPEG",
+        "Texture": "data/imb/Texture/n01797886/ILSVRC2012_val_00042038.JPEG",
+        "color": "data/imb/color/n01797886/ILSVRC2012_val_00042038.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01797886/ILSVRC2012_val_00042038.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01797886/ILSVRC2012_val_00042038.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00041329",
+      "label": 2,
+      "group": "n01797886",
+      "mask": "data/imb/masks/n01797886/ILSVRC2012_val_00041329.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01797886/ILSVRC2012_val_00041329.JPEG",
+        "Texture": "data/imb/Texture/n01797886/ILSVRC2012_val_00041329.JPEG",
+        "color": "data/imb/color/n01797886/ILSVRC2012_val_00041329.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01797886/ILSVRC2012_val_00041329.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01797886/ILSVRC2012_val_00041329.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00007957",
+      "label": 3,
+      "group": "n01877812",
+      "mask": "data/imb/masks/n01877812/ILSVRC2012_val_00007957.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01877812/ILSVRC2012_val_00007957.JPEG",
+        "Texture": "data/imb/Texture/n01877812/ILSVRC2012_val_00007957.JPEG",
+        "color": "data/imb/color/n01877812/ILSVRC2012_val_00007957.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01877812/ILSVRC2012_val_00007957.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01877812/ILSVRC2012_val_00007957.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00000655",
+      "label": 3,
+      "group": "n01877812",
+      "mask": "data/imb/masks/n01877812/ILSVRC2012_val_00000655.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01877812/ILSVRC2012_val_00000655.JPEG",
+        "Texture": "data/imb/Texture/n01877812/ILSVRC2012_val_00000655.JPEG",
+        "color": "data/imb/color/n01877812/ILSVRC2012_val_00000655.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01877812/ILSVRC2012_val_00000655.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01877812/ILSVRC2012_val_00000655.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00005234",
+      "label": 3,
+      "group": "n01877812",
+      "mask": "data/imb/masks/n01877812/ILSVRC2012_val_00005234.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01877812/ILSVRC2012_val_00005234.JPEG",
+        "Texture": "data/imb/Texture/n01877812/ILSVRC2012_val_00005234.JPEG",
+        "color": "data/imb/color/n01877812/ILSVRC2012_val_00005234.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01877812/ILSVRC2012_val_00005234.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01877812/ILSVRC2012_val_00005234.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00044269",
+      "label": 3,
+      "group": "n01877812",
+      "mask": "data/imb/masks/n01877812/ILSVRC2012_val_00044269.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01877812/ILSVRC2012_val_00044269.JPEG",
+        "Texture": "data/imb/Texture/n01877812/ILSVRC2012_val_00044269.JPEG",
+        "color": "data/imb/color/n01877812/ILSVRC2012_val_00044269.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01877812/ILSVRC2012_val_00044269.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01877812/ILSVRC2012_val_00044269.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00004845",
+      "label": 3,
+      "group": "n01877812",
+      "mask": "data/imb/masks/n01877812/ILSVRC2012_val_00004845.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01877812/ILSVRC2012_val_00004845.JPEG",
+        "Texture": "data/imb/Texture/n01877812/ILSVRC2012_val_00004845.JPEG",
+        "color": "data/imb/color/n01877812/ILSVRC2012_val_00004845.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01877812/ILSVRC2012_val_00004845.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01877812/ILSVRC2012_val_00004845.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00045429",
+      "label": 4,
+      "group": "n01924916",
+      "mask": "data/imb/masks/n01924916/ILSVRC2012_val_00045429.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01924916/ILSVRC2012_val_00045429.JPEG",
+        "Texture": "data/imb/Texture/n01924916/ILSVRC2012_val_00045429.JPEG",
+        "color": "data/imb/color/n01924916/ILSVRC2012_val_00045429.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01924916/ILSVRC2012_val_00045429.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01924916/ILSVRC2012_val_00045429.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00027585",
+      "label": 4,
+      "group": "n01924916",
+      "mask": "data/imb/masks/n01924916/ILSVRC2012_val_00027585.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01924916/ILSVRC2012_val_00027585.JPEG",
+        "Texture": "data/imb/Texture/n01924916/ILSVRC2012_val_00027585.JPEG",
+        "color": "data/imb/color/n01924916/ILSVRC2012_val_00027585.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01924916/ILSVRC2012_val_00027585.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01924916/ILSVRC2012_val_00027585.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00040505",
+      "label": 4,
+      "group": "n01924916",
+      "mask": "data/imb/masks/n01924916/ILSVRC2012_val_00040505.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01924916/ILSVRC2012_val_00040505.JPEG",
+        "Texture": "data/imb/Texture/n01924916/ILSVRC2012_val_00040505.JPEG",
+        "color": "data/imb/color/n01924916/ILSVRC2012_val_00040505.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01924916/ILSVRC2012_val_00040505.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01924916/ILSVRC2012_val_00040505.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00007683",
+      "label": 4,
+      "group": "n01924916",
+      "mask": "data/imb/masks/n01924916/ILSVRC2012_val_00007683.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01924916/ILSVRC2012_val_00007683.JPEG",
+        "Texture": "data/imb/Texture/n01924916/ILSVRC2012_val_00007683.JPEG",
+        "color": "data/imb/color/n01924916/ILSVRC2012_val_00007683.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01924916/ILSVRC2012_val_00007683.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01924916/ILSVRC2012_val_00007683.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00032764",
+      "label": 4,
+      "group": "n01924916",
+      "mask": "data/imb/masks/n01924916/ILSVRC2012_val_00032764.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n01924916/ILSVRC2012_val_00032764.JPEG",
+        "Texture": "data/imb/Texture/n01924916/ILSVRC2012_val_00032764.JPEG",
+        "color": "data/imb/color/n01924916/ILSVRC2012_val_00032764.JPEG",
+        "Class-Name": "data/imb/Class-Name/n01924916/ILSVRC2012_val_00032764.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n01924916/ILSVRC2012_val_00032764.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00004390",
+      "label": 5,
+      "group": "n02090622",
+      "mask": "data/imb/masks/n02090622/ILSVRC2012_val_00004390.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02090622/ILSVRC2012_val_00004390.JPEG",
+        "Texture": "data/imb/Texture/n02090622/ILSVRC2012_val_00004390.JPEG",
+        "color": "data/imb/color/n02090622/ILSVRC2012_val_00004390.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02090622/ILSVRC2012_val_00004390.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02090622/ILSVRC2012_val_00004390.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00018654",
+      "label": 5,
+      "group": "n02090622",
+      "mask": "data/imb/masks/n02090622/ILSVRC2012_val_00018654.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02090622/ILSVRC2012_val_00018654.JPEG",
+        "Texture": "data/imb/Texture/n02090622/ILSVRC2012_val_00018654.JPEG",
+        "color": "data/imb/color/n02090622/ILSVRC2012_val_00018654.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02090622/ILSVRC2012_val_00018654.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02090622/ILSVRC2012_val_00018654.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00013804",
+      "label": 5,
+      "group": "n02090622",
+      "mask": "data/imb/masks/n02090622/ILSVRC2012_val_00013804.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02090622/ILSVRC2012_val_00013804.JPEG",
+        "Texture": "data/imb/Texture/n02090622/ILSVRC2012_val_00013804.JPEG",
+        "color": "data/imb/color/n02090622/ILSVRC2012_val_00013804.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02090622/ILSVRC2012_val_00013804.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02090622/ILSVRC2012_val_00013804.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00047707",
+      "label": 5,
+      "group": "n02090622",
+      "mask": "data/imb/masks/n02090622/ILSVRC2012_val_00047707.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02090622/ILSVRC2012_val_00047707.JPEG",
+        "Texture": "data/imb/Texture/n02090622/ILSVRC2012_val_00047707.JPEG",
+        "color": "data/imb/color/n02090622/ILSVRC2012_val_00047707.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02090622/ILSVRC2012_val_00047707.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02090622/ILSVRC2012_val_00047707.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00006265",
+      "label": 5,
+      "group": "n02090622",
+      "mask": "data/imb/masks/n02090622/ILSVRC2012_val_00006265.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02090622/ILSVRC2012_val_00006265.JPEG",
+        "Texture": "data/imb/Texture/n02090622/ILSVRC2012_val_00006265.JPEG",
+        "color": "data/imb/color/n02090622/ILSVRC2012_val_00006265.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02090622/ILSVRC2012_val_00006265.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02090622/ILSVRC2012_val_00006265.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00037676",
+      "label": 6,
+      "group": "n02091467",
+      "mask": "data/imb/masks/n02091467/ILSVRC2012_val_00037676.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02091467/ILSVRC2012_val_00037676.JPEG",
+        "Texture": "data/imb/Texture/n02091467/ILSVRC2012_val_00037676.JPEG",
+        "color": "data/imb/color/n02091467/ILSVRC2012_val_00037676.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02091467/ILSVRC2012_val_00037676.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02091467/ILSVRC2012_val_00037676.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00029705",
+      "label": 6,
+      "group": "n02091467",
+      "mask": "data/imb/masks/n02091467/ILSVRC2012_val_00029705.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02091467/ILSVRC2012_val_00029705.JPEG",
+        "Texture": "data/imb/Texture/n02091467/ILSVRC2012_val_00029705.JPEG",
+        "color": "data/imb/color/n02091467/ILSVRC2012_val_00029705.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02091467/ILSVRC2012_val_00029705.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02091467/ILSVRC2012_val_00029705.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00030433",
+      "label": 6,
+      "group": "n02091467",
+      "mask": "data/imb/masks/n02091467/ILSVRC2012_val_00030433.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02091467/ILSVRC2012_val_00030433.JPEG",
+        "Texture": "data/imb/Texture/n02091467/ILSVRC2012_val_00030433.JPEG",
+        "color": "data/imb/color/n02091467/ILSVRC2012_val_00030433.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02091467/ILSVRC2012_val_00030433.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02091467/ILSVRC2012_val_00030433.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00030088",
+      "label": 6,
+      "group": "n02091467",
+      "mask": "data/imb/masks/n02091467/ILSVRC2012_val_00030088.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02091467/ILSVRC2012_val_00030088.JPEG",
+        "Texture": "data/imb/Texture/n02091467/ILSVRC2012_val_00030088.JPEG",
+        "color": "data/imb/color/n02091467/ILSVRC2012_val_00030088.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02091467/ILSVRC2012_val_00030088.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02091467/ILSVRC2012_val_00030088.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00044176",
+      "label": 6,
+      "group": "n02091467",
+      "mask": "data/imb/masks/n02091467/ILSVRC2012_val_00044176.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02091467/ILSVRC2012_val_00044176.JPEG",
+        "Texture": "data/imb/Texture/n02091467/ILSVRC2012_val_00044176.JPEG",
+        "color": "data/imb/color/n02091467/ILSVRC2012_val_00044176.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02091467/ILSVRC2012_val_00044176.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02091467/ILSVRC2012_val_00044176.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00042884",
+      "label": 7,
+      "group": "n02099849",
+      "mask": "data/imb/masks/n02099849/ILSVRC2012_val_00042884.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02099849/ILSVRC2012_val_00042884.JPEG",
+        "Texture": "data/imb/Texture/n02099849/ILSVRC2012_val_00042884.JPEG",
+        "color": "data/imb/color/n02099849/ILSVRC2012_val_00042884.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02099849/ILSVRC2012_val_00042884.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02099849/ILSVRC2012_val_00042884.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00019468",
+      "label": 7,
+      "group": "n02099849",
+      "mask": "data/imb/masks/n02099849/ILSVRC2012_val_00019468.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02099849/ILSVRC2012_val_00019468.JPEG",
+        "Texture": "data/imb/Texture/n02099849/ILSVRC2012_val_00019468.JPEG",
+        "color": "data/imb/color/n02099849/ILSVRC2012_val_00019468.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02099849/ILSVRC2012_val_00019468.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02099849/ILSVRC2012_val_00019468.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00021296",
+      "label": 7,
+      "group": "n02099849",
+      "mask": "data/imb/masks/n02099849/ILSVRC2012_val_00021296.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02099849/ILSVRC2012_val_00021296.JPEG",
+        "Texture": "data/imb/Texture/n02099849/ILSVRC2012_val_00021296.JPEG",
+        "color": "data/imb/color/n02099849/ILSVRC2012_val_00021296.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02099849/ILSVRC2012_val_00021296.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02099849/ILSVRC2012_val_00021296.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00017377",
+      "label": 7,
+      "group": "n02099849",
+      "mask": "data/imb/masks/n02099849/ILSVRC2012_val_00017377.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02099849/ILSVRC2012_val_00017377.JPEG",
+        "Texture": "data/imb/Texture/n02099849/ILSVRC2012_val_00017377.JPEG",
+        "color": "data/imb/color/n02099849/ILSVRC2012_val_00017377.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02099849/ILSVRC2012_val_00017377.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02099849/ILSVRC2012_val_00017377.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00038430",
+      "label": 7,
+      "group": "n02099849",
+      "mask": "data/imb/masks/n02099849/ILSVRC2012_val_00038430.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02099849/ILSVRC2012_val_00038430.JPEG",
+        "Texture": "data/imb/Texture/n02099849/ILSVRC2012_val_00038430.JPEG",
+        "color": "data/imb/color/n02099849/ILSVRC2012_val_00038430.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02099849/ILSVRC2012_val_00038430.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02099849/ILSVRC2012_val_00038430.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00017711",
+      "label": 8,
+      "group": "n02100236",
+      "mask": "data/imb/masks/n02100236/ILSVRC2012_val_00017711.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02100236/ILSVRC2012_val_00017711.JPEG",
+        "Texture": "data/imb/Texture/n02100236/ILSVRC2012_val_00017711.JPEG",
+        "color": "data/imb/color/n02100236/ILSVRC2012_val_00017711.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02100236/ILSVRC2012_val_00017711.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02100236/ILSVRC2012_val_00017711.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00023577",
+      "label": 8,
+      "group": "n02100236",
+      "mask": "data/imb/masks/n02100236/ILSVRC2012_val_00023577.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02100236/ILSVRC2012_val_00023577.JPEG",
+        "Texture": "data/imb/Texture/n02100236/ILSVRC2012_val_00023577.JPEG",
+        "color": "data/imb/color/n02100236/ILSVRC2012_val_00023577.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02100236/ILSVRC2012_val_00023577.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02100236/ILSVRC2012_val_00023577.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00013991",
+      "label": 8,
+      "group": "n02100236",
+      "mask": "data/imb/masks/n02100236/ILSVRC2012_val_00013991.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02100236/ILSVRC2012_val_00013991.JPEG",
+        "Texture": "data/imb/Texture/n02100236/ILSVRC2012_val_00013991.JPEG",
+        "color": "data/imb/color/n02100236/ILSVRC2012_val_00013991.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02100236/ILSVRC2012_val_00013991.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02100236/ILSVRC2012_val_00013991.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00038044",
+      "label": 8,
+      "group": "n02100236",
+      "mask": "data/imb/masks/n02100236/ILSVRC2012_val_00038044.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02100236/ILSVRC2012_val_00038044.JPEG",
+        "Texture": "data/imb/Texture/n02100236/ILSVRC2012_val_00038044.JPEG",
+        "color": "data/imb/color/n02100236/ILSVRC2012_val_00038044.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02100236/ILSVRC2012_val_00038044.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02100236/ILSVRC2012_val_00038044.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00043413",
+      "label": 8,
+      "group": "n02100236",
+      "mask": "data/imb/masks/n02100236/ILSVRC2012_val_00043413.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02100236/ILSVRC2012_val_00043413.JPEG",
+        "Texture": "data/imb/Texture/n02100236/ILSVRC2012_val_00043413.JPEG",
+        "color": "data/imb/color/n02100236/ILSVRC2012_val_00043413.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02100236/ILSVRC2012_val_00043413.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02100236/ILSVRC2012_val_00043413.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00031640",
+      "label": 9,
+      "group": "n02101556",
+      "mask": "data/imb/masks/n02101556/ILSVRC2012_val_00031640.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02101556/ILSVRC2012_val_00031640.JPEG",
+        "Texture": "data/imb/Texture/n02101556/ILSVRC2012_val_00031640.JPEG",
+        "color": "data/imb/color/n02101556/ILSVRC2012_val_00031640.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02101556/ILSVRC2012_val_00031640.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02101556/ILSVRC2012_val_00031640.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00040291",
+      "label": 9,
+      "group": "n02101556",
+      "mask": "data/imb/masks/n02101556/ILSVRC2012_val_00040291.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02101556/ILSVRC2012_val_00040291.JPEG",
+        "Texture": "data/imb/Texture/n02101556/ILSVRC2012_val_00040291.JPEG",
+        "color": "data/imb/color/n02101556/ILSVRC2012_val_00040291.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02101556/ILSVRC2012_val_00040291.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02101556/ILSVRC2012_val_00040291.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00030747",
+      "label": 9,
+      "group": "n02101556",
+      "mask": "data/imb/masks/n02101556/ILSVRC2012_val_00030747.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02101556/ILSVRC2012_val_00030747.JPEG",
+        "Texture": "data/imb/Texture/n02101556/ILSVRC2012_val_00030747.JPEG",
+        "color": "data/imb/color/n02101556/ILSVRC2012_val_00030747.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02101556/ILSVRC2012_val_00030747.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02101556/ILSVRC2012_val_00030747.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00008368",
+      "label": 9,
+      "group": "n02101556",
+      "mask": "data/imb/masks/n02101556/ILSVRC2012_val_00008368.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02101556/ILSVRC2012_val_00008368.JPEG",
+        "Texture": "data/imb/Texture/n02101556/ILSVRC2012_val_00008368.JPEG",
+        "color": "data/imb/color/n02101556/ILSVRC2012_val_00008368.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02101556/ILSVRC2012_val_00008368.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02101556/ILSVRC2012_val_00008368.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00026353",
+      "label": 9,
+      "group": "n02101556",
+      "mask": "data/imb/masks/n02101556/ILSVRC2012_val_00026353.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02101556/ILSVRC2012_val_00026353.JPEG",
+        "Texture": "data/imb/Texture/n02101556/ILSVRC2012_val_00026353.JPEG",
+        "color": "data/imb/color/n02101556/ILSVRC2012_val_00026353.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02101556/ILSVRC2012_val_00026353.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02101556/ILSVRC2012_val_00026353.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00019333",
+      "label": 10,
+      "group": "n02107683",
+      "mask": "data/imb/masks/n02107683/ILSVRC2012_val_00019333.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02107683/ILSVRC2012_val_00019333.JPEG",
+        "Texture": "data/imb/Texture/n02107683/ILSVRC2012_val_00019333.JPEG",
+        "color": "data/imb/color/n02107683/ILSVRC2012_val_00019333.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02107683/ILSVRC2012_val_00019333.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02107683/ILSVRC2012_val_00019333.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00006944",
+      "label": 10,
+      "group": "n02107683",
+      "mask": "data/imb/masks/n02107683/ILSVRC2012_val_00006944.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02107683/ILSVRC2012_val_00006944.JPEG",
+        "Texture": "data/imb/Texture/n02107683/ILSVRC2012_val_00006944.JPEG",
+        "color": "data/imb/color/n02107683/ILSVRC2012_val_00006944.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02107683/ILSVRC2012_val_00006944.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02107683/ILSVRC2012_val_00006944.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00020589",
+      "label": 10,
+      "group": "n02107683",
+      "mask": "data/imb/masks/n02107683/ILSVRC2012_val_00020589.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02107683/ILSVRC2012_val_00020589.JPEG",
+        "Texture": "data/imb/Texture/n02107683/ILSVRC2012_val_00020589.JPEG",
+        "color": "data/imb/color/n02107683/ILSVRC2012_val_00020589.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02107683/ILSVRC2012_val_00020589.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02107683/ILSVRC2012_val_00020589.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00011322",
+      "label": 10,
+      "group": "n02107683",
+      "mask": "data/imb/masks/n02107683/ILSVRC2012_val_00011322.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02107683/ILSVRC2012_val_00011322.JPEG",
+        "Texture": "data/imb/Texture/n02107683/ILSVRC2012_val_00011322.JPEG",
+        "color": "data/imb/color/n02107683/ILSVRC2012_val_00011322.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02107683/ILSVRC2012_val_00011322.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02107683/ILSVRC2012_val_00011322.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00007086",
+      "label": 10,
+      "group": "n02107683",
+      "mask": "data/imb/masks/n02107683/ILSVRC2012_val_00007086.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02107683/ILSVRC2012_val_00007086.JPEG",
+        "Texture": "data/imb/Texture/n02107683/ILSVRC2012_val_00007086.JPEG",
+        "color": "data/imb/color/n02107683/ILSVRC2012_val_00007086.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02107683/ILSVRC2012_val_00007086.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02107683/ILSVRC2012_val_00007086.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00023415",
+      "label": 11,
+      "group": "n02115641",
+      "mask": "data/imb/masks/n02115641/ILSVRC2012_val_00023415.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115641/ILSVRC2012_val_00023415.JPEG",
+        "Texture": "data/imb/Texture/n02115641/ILSVRC2012_val_00023415.JPEG",
+        "color": "data/imb/color/n02115641/ILSVRC2012_val_00023415.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115641/ILSVRC2012_val_00023415.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115641/ILSVRC2012_val_00023415.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00039177",
+      "label": 11,
+      "group": "n02115641",
+      "mask": "data/imb/masks/n02115641/ILSVRC2012_val_00039177.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115641/ILSVRC2012_val_00039177.JPEG",
+        "Texture": "data/imb/Texture/n02115641/ILSVRC2012_val_00039177.JPEG",
+        "color": "data/imb/color/n02115641/ILSVRC2012_val_00039177.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115641/ILSVRC2012_val_00039177.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115641/ILSVRC2012_val_00039177.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00042614",
+      "label": 11,
+      "group": "n02115641",
+      "mask": "data/imb/masks/n02115641/ILSVRC2012_val_00042614.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115641/ILSVRC2012_val_00042614.JPEG",
+        "Texture": "data/imb/Texture/n02115641/ILSVRC2012_val_00042614.JPEG",
+        "color": "data/imb/color/n02115641/ILSVRC2012_val_00042614.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115641/ILSVRC2012_val_00042614.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115641/ILSVRC2012_val_00042614.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00042731",
+      "label": 11,
+      "group": "n02115641",
+      "mask": "data/imb/masks/n02115641/ILSVRC2012_val_00042731.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115641/ILSVRC2012_val_00042731.JPEG",
+        "Texture": "data/imb/Texture/n02115641/ILSVRC2012_val_00042731.JPEG",
+        "color": "data/imb/color/n02115641/ILSVRC2012_val_00042731.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115641/ILSVRC2012_val_00042731.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115641/ILSVRC2012_val_00042731.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00000604",
+      "label": 11,
+      "group": "n02115641",
+      "mask": "data/imb/masks/n02115641/ILSVRC2012_val_00000604.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115641/ILSVRC2012_val_00000604.JPEG",
+        "Texture": "data/imb/Texture/n02115641/ILSVRC2012_val_00000604.JPEG",
+        "color": "data/imb/color/n02115641/ILSVRC2012_val_00000604.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115641/ILSVRC2012_val_00000604.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115641/ILSVRC2012_val_00000604.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00048438",
+      "label": 12,
+      "group": "n02115913",
+      "mask": "data/imb/masks/n02115913/ILSVRC2012_val_00048438.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115913/ILSVRC2012_val_00048438.JPEG",
+        "Texture": "data/imb/Texture/n02115913/ILSVRC2012_val_00048438.JPEG",
+        "color": "data/imb/color/n02115913/ILSVRC2012_val_00048438.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115913/ILSVRC2012_val_00048438.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115913/ILSVRC2012_val_00048438.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00015888",
+      "label": 12,
+      "group": "n02115913",
+      "mask": "data/imb/masks/n02115913/ILSVRC2012_val_00015888.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115913/ILSVRC2012_val_00015888.JPEG",
+        "Texture": "data/imb/Texture/n02115913/ILSVRC2012_val_00015888.JPEG",
+        "color": "data/imb/color/n02115913/ILSVRC2012_val_00015888.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115913/ILSVRC2012_val_00015888.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115913/ILSVRC2012_val_00015888.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00026888",
+      "label": 12,
+      "group": "n02115913",
+      "mask": "data/imb/masks/n02115913/ILSVRC2012_val_00026888.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115913/ILSVRC2012_val_00026888.JPEG",
+        "Texture": "data/imb/Texture/n02115913/ILSVRC2012_val_00026888.JPEG",
+        "color": "data/imb/color/n02115913/ILSVRC2012_val_00026888.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115913/ILSVRC2012_val_00026888.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115913/ILSVRC2012_val_00026888.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00010834",
+      "label": 12,
+      "group": "n02115913",
+      "mask": "data/imb/masks/n02115913/ILSVRC2012_val_00010834.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115913/ILSVRC2012_val_00010834.JPEG",
+        "Texture": "data/imb/Texture/n02115913/ILSVRC2012_val_00010834.JPEG",
+        "color": "data/imb/color/n02115913/ILSVRC2012_val_00010834.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115913/ILSVRC2012_val_00010834.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115913/ILSVRC2012_val_00010834.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00015330",
+      "label": 12,
+      "group": "n02115913",
+      "mask": "data/imb/masks/n02115913/ILSVRC2012_val_00015330.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02115913/ILSVRC2012_val_00015330.JPEG",
+        "Texture": "data/imb/Texture/n02115913/ILSVRC2012_val_00015330.JPEG",
+        "color": "data/imb/color/n02115913/ILSVRC2012_val_00015330.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02115913/ILSVRC2012_val_00015330.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02115913/ILSVRC2012_val_00015330.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00010405",
+      "label": 13,
+      "group": "n02116738",
+      "mask": "data/imb/masks/n02116738/ILSVRC2012_val_00010405.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02116738/ILSVRC2012_val_00010405.JPEG",
+        "Texture": "data/imb/Texture/n02116738/ILSVRC2012_val_00010405.JPEG",
+        "color": "data/imb/color/n02116738/ILSVRC2012_val_00010405.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02116738/ILSVRC2012_val_00010405.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02116738/ILSVRC2012_val_00010405.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00022569",
+      "label": 13,
+      "group": "n02116738",
+      "mask": "data/imb/masks/n02116738/ILSVRC2012_val_00022569.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02116738/ILSVRC2012_val_00022569.JPEG",
+        "Texture": "data/imb/Texture/n02116738/ILSVRC2012_val_00022569.JPEG",
+        "color": "data/imb/color/n02116738/ILSVRC2012_val_00022569.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02116738/ILSVRC2012_val_00022569.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02116738/ILSVRC2012_val_00022569.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00010487",
+      "label": 13,
+      "group": "n02116738",
+      "mask": "data/imb/masks/n02116738/ILSVRC2012_val_00010487.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02116738/ILSVRC2012_val_00010487.JPEG",
+        "Texture": "data/imb/Texture/n02116738/ILSVRC2012_val_00010487.JPEG",
+        "color": "data/imb/color/n02116738/ILSVRC2012_val_00010487.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02116738/ILSVRC2012_val_00010487.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02116738/ILSVRC2012_val_00010487.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00042267",
+      "label": 13,
+      "group": "n02116738",
+      "mask": "data/imb/masks/n02116738/ILSVRC2012_val_00042267.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02116738/ILSVRC2012_val_00042267.JPEG",
+        "Texture": "data/imb/Texture/n02116738/ILSVRC2012_val_00042267.JPEG",
+        "color": "data/imb/color/n02116738/ILSVRC2012_val_00042267.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02116738/ILSVRC2012_val_00042267.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02116738/ILSVRC2012_val_00042267.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00014532",
+      "label": 13,
+      "group": "n02116738",
+      "mask": "data/imb/masks/n02116738/ILSVRC2012_val_00014532.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02116738/ILSVRC2012_val_00014532.JPEG",
+        "Texture": "data/imb/Texture/n02116738/ILSVRC2012_val_00014532.JPEG",
+        "color": "data/imb/color/n02116738/ILSVRC2012_val_00014532.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02116738/ILSVRC2012_val_00014532.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02116738/ILSVRC2012_val_00014532.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00043127",
+      "label": 14,
+      "group": "n02120079",
+      "mask": "data/imb/masks/n02120079/ILSVRC2012_val_00043127.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02120079/ILSVRC2012_val_00043127.JPEG",
+        "Texture": "data/imb/Texture/n02120079/ILSVRC2012_val_00043127.JPEG",
+        "color": "data/imb/color/n02120079/ILSVRC2012_val_00043127.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02120079/ILSVRC2012_val_00043127.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02120079/ILSVRC2012_val_00043127.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00025068",
+      "label": 14,
+      "group": "n02120079",
+      "mask": "data/imb/masks/n02120079/ILSVRC2012_val_00025068.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02120079/ILSVRC2012_val_00025068.JPEG",
+        "Texture": "data/imb/Texture/n02120079/ILSVRC2012_val_00025068.JPEG",
+        "color": "data/imb/color/n02120079/ILSVRC2012_val_00025068.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02120079/ILSVRC2012_val_00025068.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02120079/ILSVRC2012_val_00025068.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00015412",
+      "label": 14,
+      "group": "n02120079",
+      "mask": "data/imb/masks/n02120079/ILSVRC2012_val_00015412.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02120079/ILSVRC2012_val_00015412.JPEG",
+        "Texture": "data/imb/Texture/n02120079/ILSVRC2012_val_00015412.JPEG",
+        "color": "data/imb/color/n02120079/ILSVRC2012_val_00015412.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02120079/ILSVRC2012_val_00015412.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02120079/ILSVRC2012_val_00015412.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00035154",
+      "label": 14,
+      "group": "n02120079",
+      "mask": "data/imb/masks/n02120079/ILSVRC2012_val_00035154.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02120079/ILSVRC2012_val_00035154.JPEG",
+        "Texture": "data/imb/Texture/n02120079/ILSVRC2012_val_00035154.JPEG",
+        "color": "data/imb/color/n02120079/ILSVRC2012_val_00035154.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02120079/ILSVRC2012_val_00035154.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02120079/ILSVRC2012_val_00035154.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00002447",
+      "label": 14,
+      "group": "n02120079",
+      "mask": "data/imb/masks/n02120079/ILSVRC2012_val_00002447.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n02120079/ILSVRC2012_val_00002447.JPEG",
+        "Texture": "data/imb/Texture/n02120079/ILSVRC2012_val_00002447.JPEG",
+        "color": "data/imb/color/n02120079/ILSVRC2012_val_00002447.JPEG",
+        "Class-Name": "data/imb/Class-Name/n02120079/ILSVRC2012_val_00002447.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n02120079/ILSVRC2012_val_00002447.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00000249",
+      "label": 15,
+      "group": "n03134739",
+      "mask": "data/imb/masks/n03134739/ILSVRC2012_val_00000249.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03134739/ILSVRC2012_val_00000249.JPEG",
+        "Texture": "data/imb/Texture/n03134739/ILSVRC2012_val_00000249.JPEG",
+        "color": "data/imb/color/n03134739/ILSVRC2012_val_00000249.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03134739/ILSVRC2012_val_00000249.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03134739/ILSVRC2012_val_00000249.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00041100",
+      "label": 15,
+      "group": "n03134739",
+      "mask": "data/imb/masks/n03134739/ILSVRC2012_val_00041100.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03134739/ILSVRC2012_val_00041100.JPEG",
+        "Texture": "data/imb/Texture/n03134739/ILSVRC2012_val_00041100.JPEG",
+        "color": "data/imb/color/n03134739/ILSVRC2012_val_00041100.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03134739/ILSVRC2012_val_00041100.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03134739/ILSVRC2012_val_00041100.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00006288",
+      "label": 15,
+      "group": "n03134739",
+      "mask": "data/imb/masks/n03134739/ILSVRC2012_val_00006288.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03134739/ILSVRC2012_val_00006288.JPEG",
+        "Texture": "data/imb/Texture/n03134739/ILSVRC2012_val_00006288.JPEG",
+        "color": "data/imb/color/n03134739/ILSVRC2012_val_00006288.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03134739/ILSVRC2012_val_00006288.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03134739/ILSVRC2012_val_00006288.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00034157",
+      "label": 15,
+      "group": "n03134739",
+      "mask": "data/imb/masks/n03134739/ILSVRC2012_val_00034157.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03134739/ILSVRC2012_val_00034157.JPEG",
+        "Texture": "data/imb/Texture/n03134739/ILSVRC2012_val_00034157.JPEG",
+        "color": "data/imb/color/n03134739/ILSVRC2012_val_00034157.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03134739/ILSVRC2012_val_00034157.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03134739/ILSVRC2012_val_00034157.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00035506",
+      "label": 15,
+      "group": "n03134739",
+      "mask": "data/imb/masks/n03134739/ILSVRC2012_val_00035506.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03134739/ILSVRC2012_val_00035506.JPEG",
+        "Texture": "data/imb/Texture/n03134739/ILSVRC2012_val_00035506.JPEG",
+        "color": "data/imb/color/n03134739/ILSVRC2012_val_00035506.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03134739/ILSVRC2012_val_00035506.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03134739/ILSVRC2012_val_00035506.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00048678",
+      "label": 16,
+      "group": "n03272562",
+      "mask": "data/imb/masks/n03272562/ILSVRC2012_val_00048678.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03272562/ILSVRC2012_val_00048678.JPEG",
+        "Texture": "data/imb/Texture/n03272562/ILSVRC2012_val_00048678.JPEG",
+        "color": "data/imb/color/n03272562/ILSVRC2012_val_00048678.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03272562/ILSVRC2012_val_00048678.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03272562/ILSVRC2012_val_00048678.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00049821",
+      "label": 16,
+      "group": "n03272562",
+      "mask": "data/imb/masks/n03272562/ILSVRC2012_val_00049821.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03272562/ILSVRC2012_val_00049821.JPEG",
+        "Texture": "data/imb/Texture/n03272562/ILSVRC2012_val_00049821.JPEG",
+        "color": "data/imb/color/n03272562/ILSVRC2012_val_00049821.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03272562/ILSVRC2012_val_00049821.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03272562/ILSVRC2012_val_00049821.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00030381",
+      "label": 16,
+      "group": "n03272562",
+      "mask": "data/imb/masks/n03272562/ILSVRC2012_val_00030381.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03272562/ILSVRC2012_val_00030381.JPEG",
+        "Texture": "data/imb/Texture/n03272562/ILSVRC2012_val_00030381.JPEG",
+        "color": "data/imb/color/n03272562/ILSVRC2012_val_00030381.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03272562/ILSVRC2012_val_00030381.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03272562/ILSVRC2012_val_00030381.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00024364",
+      "label": 16,
+      "group": "n03272562",
+      "mask": "data/imb/masks/n03272562/ILSVRC2012_val_00024364.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03272562/ILSVRC2012_val_00024364.JPEG",
+        "Texture": "data/imb/Texture/n03272562/ILSVRC2012_val_00024364.JPEG",
+        "color": "data/imb/color/n03272562/ILSVRC2012_val_00024364.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03272562/ILSVRC2012_val_00024364.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03272562/ILSVRC2012_val_00024364.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00006515",
+      "label": 16,
+      "group": "n03272562",
+      "mask": "data/imb/masks/n03272562/ILSVRC2012_val_00006515.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03272562/ILSVRC2012_val_00006515.JPEG",
+        "Texture": "data/imb/Texture/n03272562/ILSVRC2012_val_00006515.JPEG",
+        "color": "data/imb/color/n03272562/ILSVRC2012_val_00006515.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03272562/ILSVRC2012_val_00006515.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03272562/ILSVRC2012_val_00006515.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00019147",
+      "label": 17,
+      "group": "n03417042",
+      "mask": "data/imb/masks/n03417042/ILSVRC2012_val_00019147.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03417042/ILSVRC2012_val_00019147.JPEG",
+        "Texture": "data/imb/Texture/n03417042/ILSVRC2012_val_00019147.JPEG",
+        "color": "data/imb/color/n03417042/ILSVRC2012_val_00019147.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03417042/ILSVRC2012_val_00019147.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03417042/ILSVRC2012_val_00019147.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00036233",
+      "label": 17,
+      "group": "n03417042",
+      "mask": "data/imb/masks/n03417042/ILSVRC2012_val_00036233.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03417042/ILSVRC2012_val_00036233.JPEG",
+        "Texture": "data/imb/Texture/n03417042/ILSVRC2012_val_00036233.JPEG",
+        "color": "data/imb/color/n03417042/ILSVRC2012_val_00036233.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03417042/ILSVRC2012_val_00036233.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03417042/ILSVRC2012_val_00036233.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00031313",
+      "label": 17,
+      "group": "n03417042",
+      "mask": "data/imb/masks/n03417042/ILSVRC2012_val_00031313.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03417042/ILSVRC2012_val_00031313.JPEG",
+        "Texture": "data/imb/Texture/n03417042/ILSVRC2012_val_00031313.JPEG",
+        "color": "data/imb/color/n03417042/ILSVRC2012_val_00031313.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03417042/ILSVRC2012_val_00031313.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03417042/ILSVRC2012_val_00031313.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00006922",
+      "label": 17,
+      "group": "n03417042",
+      "mask": "data/imb/masks/n03417042/ILSVRC2012_val_00006922.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03417042/ILSVRC2012_val_00006922.JPEG",
+        "Texture": "data/imb/Texture/n03417042/ILSVRC2012_val_00006922.JPEG",
+        "color": "data/imb/color/n03417042/ILSVRC2012_val_00006922.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03417042/ILSVRC2012_val_00006922.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03417042/ILSVRC2012_val_00006922.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00027150",
+      "label": 17,
+      "group": "n03417042",
+      "mask": "data/imb/masks/n03417042/ILSVRC2012_val_00027150.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n03417042/ILSVRC2012_val_00027150.JPEG",
+        "Texture": "data/imb/Texture/n03417042/ILSVRC2012_val_00027150.JPEG",
+        "color": "data/imb/color/n03417042/ILSVRC2012_val_00027150.JPEG",
+        "Class-Name": "data/imb/Class-Name/n03417042/ILSVRC2012_val_00027150.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n03417042/ILSVRC2012_val_00027150.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00013441",
+      "label": 18,
+      "group": "n04335435",
+      "mask": "data/imb/masks/n04335435/ILSVRC2012_val_00013441.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04335435/ILSVRC2012_val_00013441.JPEG",
+        "Texture": "data/imb/Texture/n04335435/ILSVRC2012_val_00013441.JPEG",
+        "color": "data/imb/color/n04335435/ILSVRC2012_val_00013441.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04335435/ILSVRC2012_val_00013441.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04335435/ILSVRC2012_val_00013441.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00030861",
+      "label": 18,
+      "group": "n04335435",
+      "mask": "data/imb/masks/n04335435/ILSVRC2012_val_00030861.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04335435/ILSVRC2012_val_00030861.JPEG",
+        "Texture": "data/imb/Texture/n04335435/ILSVRC2012_val_00030861.JPEG",
+        "color": "data/imb/color/n04335435/ILSVRC2012_val_00030861.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04335435/ILSVRC2012_val_00030861.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04335435/ILSVRC2012_val_00030861.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00015862",
+      "label": 18,
+      "group": "n04335435",
+      "mask": "data/imb/masks/n04335435/ILSVRC2012_val_00015862.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04335435/ILSVRC2012_val_00015862.JPEG",
+        "Texture": "data/imb/Texture/n04335435/ILSVRC2012_val_00015862.JPEG",
+        "color": "data/imb/color/n04335435/ILSVRC2012_val_00015862.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04335435/ILSVRC2012_val_00015862.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04335435/ILSVRC2012_val_00015862.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00005737",
+      "label": 18,
+      "group": "n04335435",
+      "mask": "data/imb/masks/n04335435/ILSVRC2012_val_00005737.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04335435/ILSVRC2012_val_00005737.JPEG",
+        "Texture": "data/imb/Texture/n04335435/ILSVRC2012_val_00005737.JPEG",
+        "color": "data/imb/color/n04335435/ILSVRC2012_val_00005737.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04335435/ILSVRC2012_val_00005737.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04335435/ILSVRC2012_val_00005737.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00031357",
+      "label": 18,
+      "group": "n04335435",
+      "mask": "data/imb/masks/n04335435/ILSVRC2012_val_00031357.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04335435/ILSVRC2012_val_00031357.JPEG",
+        "Texture": "data/imb/Texture/n04335435/ILSVRC2012_val_00031357.JPEG",
+        "color": "data/imb/color/n04335435/ILSVRC2012_val_00031357.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04335435/ILSVRC2012_val_00031357.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04335435/ILSVRC2012_val_00031357.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00031329",
+      "label": 19,
+      "group": "n04487081",
+      "mask": "data/imb/masks/n04487081/ILSVRC2012_val_00031329.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04487081/ILSVRC2012_val_00031329.JPEG",
+        "Texture": "data/imb/Texture/n04487081/ILSVRC2012_val_00031329.JPEG",
+        "color": "data/imb/color/n04487081/ILSVRC2012_val_00031329.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04487081/ILSVRC2012_val_00031329.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04487081/ILSVRC2012_val_00031329.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00008004",
+      "label": 19,
+      "group": "n04487081",
+      "mask": "data/imb/masks/n04487081/ILSVRC2012_val_00008004.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04487081/ILSVRC2012_val_00008004.JPEG",
+        "Texture": "data/imb/Texture/n04487081/ILSVRC2012_val_00008004.JPEG",
+        "color": "data/imb/color/n04487081/ILSVRC2012_val_00008004.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04487081/ILSVRC2012_val_00008004.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04487081/ILSVRC2012_val_00008004.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00006998",
+      "label": 19,
+      "group": "n04487081",
+      "mask": "data/imb/masks/n04487081/ILSVRC2012_val_00006998.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04487081/ILSVRC2012_val_00006998.JPEG",
+        "Texture": "data/imb/Texture/n04487081/ILSVRC2012_val_00006998.JPEG",
+        "color": "data/imb/color/n04487081/ILSVRC2012_val_00006998.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04487081/ILSVRC2012_val_00006998.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04487081/ILSVRC2012_val_00006998.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00026497",
+      "label": 19,
+      "group": "n04487081",
+      "mask": "data/imb/masks/n04487081/ILSVRC2012_val_00026497.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04487081/ILSVRC2012_val_00026497.JPEG",
+        "Texture": "data/imb/Texture/n04487081/ILSVRC2012_val_00026497.JPEG",
+        "color": "data/imb/color/n04487081/ILSVRC2012_val_00026497.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04487081/ILSVRC2012_val_00026497.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04487081/ILSVRC2012_val_00026497.JPEG"
+      },
+      "split": "test"
+    },
+    {
+      "id": "ILSVRC2012_val_00007142",
+      "label": 19,
+      "group": "n04487081",
+      "mask": "data/imb/masks/n04487081/ILSVRC2012_val_00007142.JPEG",
+      "images": {
+        "origin": "data/imb/origin/n04487081/ILSVRC2012_val_00007142.JPEG",
+        "Texture": "data/imb/Texture/n04487081/ILSVRC2012_val_00007142.JPEG",
+        "color": "data/imb/color/n04487081/ILSVRC2012_val_00007142.JPEG",
+        "Class-Name": "data/imb/Class-Name/n04487081/ILSVRC2012_val_00007142.JPEG",
+        "BLiP-Caption": "data/imb/BLiP-Caption/n04487081/ILSVRC2012_val_00007142.JPEG"
+      },
+      "split": "test"
+    }
+  ],
+  "mask_source": "ASOB supplied black foreground, resized to square"
+}

@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+models/
+/data/*
+!/data/demo/
+/data/demo/*
+!/data/demo/mask.png
+!/data/backgrounds/
+/data/backgrounds/*
+!/data/backgrounds/brick.png
+!/data/backgrounds/grass.png
+results/**/*.npz
+results/**/pairs/
+logs/
+
+!/results/public/imagenet9-base-42/n02112137_06537.npz

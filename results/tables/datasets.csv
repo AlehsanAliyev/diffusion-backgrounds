@@ -1,0 +1,4 @@
+dataset,identities,images,classes,conditions,mask_eligible
+imagenet9,180,540,9,3,540
+imagenetb,100,500,20,5,495
+waterbirds,400,400,2,1,380

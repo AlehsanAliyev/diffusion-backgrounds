@@ -1,0 +1,25 @@
+{
+  "completed": 4,
+  "requested": 4,
+  "exclusions": {},
+  "initial_free_bytes": 7396655104,
+  "gpu_total_bytes": 8585216000,
+  "load_seconds": 11.320299099985277,
+  "session_images": 4,
+  "session_unet_calls": 480,
+  "session_inference_seconds": 248.83882430000813,
+  "peak_allocated_bytes": 3447098880,
+  "peak_reserved_bytes": 3563061248,
+  "sessions": [
+    {
+      "initial_free_bytes": 7396655104,
+      "gpu_total_bytes": 8585216000,
+      "load_seconds": 11.320299099985277,
+      "session_images": 4,
+      "session_unet_calls": 480,
+      "session_inference_seconds": 248.83882430000813,
+      "peak_allocated_bytes": 3447098880,
+      "peak_reserved_bytes": 3563061248
+    }
+  ]
+}

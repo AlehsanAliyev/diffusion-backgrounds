@@ -1,0 +1,459 @@
+{
+  "image_source": "https://www.robots.ox.ac.uk/~vgg/data/pets/data/images.tar.gz",
+  "annotations_source": "https://www.robots.ox.ac.uk/~vgg/data/pets/data/annotations.tar.gz",
+  "selection_seed": 9061,
+  "split": "official test",
+  "samples": [
+    {
+      "id": "Birman_49",
+      "label": "cat",
+      "breed_id": 7,
+      "selection_rank": 0,
+      "image": "images/Birman_49.jpg",
+      "mask": "trimaps/Birman_49.png"
+    },
+    {
+      "id": "Bengal_42",
+      "label": "cat",
+      "breed_id": 6,
+      "selection_rank": 1,
+      "image": "images/Bengal_42.jpg",
+      "mask": "trimaps/Bengal_42.png"
+    },
+    {
+      "id": "Siamese_21",
+      "label": "cat",
+      "breed_id": 33,
+      "selection_rank": 2,
+      "image": "images/Siamese_21.jpg",
+      "mask": "trimaps/Siamese_21.png"
+    },
+    {
+      "id": "Bengal_25",
+      "label": "cat",
+      "breed_id": 6,
+      "selection_rank": 3,
+      "image": "images/Bengal_25.jpg",
+      "mask": "trimaps/Bengal_25.png"
+    },
+    {
+      "id": "Ragdoll_35",
+      "label": "cat",
+      "breed_id": 27,
+      "selection_rank": 4,
+      "image": "images/Ragdoll_35.jpg",
+      "mask": "trimaps/Ragdoll_35.png"
+    },
+    {
+      "id": "Bengal_197",
+      "label": "cat",
+      "breed_id": 6,
+      "selection_rank": 5,
+      "image": "images/Bengal_197.jpg",
+      "mask": "trimaps/Bengal_197.png"
+    },
+    {
+      "id": "Persian_77",
+      "label": "cat",
+      "breed_id": 24,
+      "selection_rank": 6,
+      "image": "images/Persian_77.jpg",
+      "mask": "trimaps/Persian_77.png"
+    },
+    {
+      "id": "Maine_Coon_80",
+      "label": "cat",
+      "breed_id": 21,
+      "selection_rank": 7,
+      "image": "images/Maine_Coon_80.jpg",
+      "mask": "trimaps/Maine_Coon_80.png"
+    },
+    {
+      "id": "Persian_68",
+      "label": "cat",
+      "breed_id": 24,
+      "selection_rank": 8,
+      "image": "images/Persian_68.jpg",
+      "mask": "trimaps/Persian_68.png"
+    },
+    {
+      "id": "Abyssinian_97",
+      "label": "cat",
+      "breed_id": 1,
+      "selection_rank": 9,
+      "image": "images/Abyssinian_97.jpg",
+      "mask": "trimaps/Abyssinian_97.png"
+    },
+    {
+      "id": "Bengal_24",
+      "label": "cat",
+      "breed_id": 6,
+      "selection_rank": 10,
+      "image": "images/Bengal_24.jpg",
+      "mask": "trimaps/Bengal_24.png"
+    },
+    {
+      "id": "Egyptian_Mau_221",
+      "label": "cat",
+      "breed_id": 12,
+      "selection_rank": 11,
+      "image": "images/Egyptian_Mau_221.jpg",
+      "mask": "trimaps/Egyptian_Mau_221.png"
+    },
+    {
+      "id": "Bengal_88",
+      "label": "cat",
+      "breed_id": 6,
+      "selection_rank": 12,
+      "image": "images/Bengal_88.jpg",
+      "mask": "trimaps/Bengal_88.png"
+    },
+    {
+      "id": "Abyssinian_85",
+      "label": "cat",
+      "breed_id": 1,
+      "selection_rank": 13,
+      "image": "images/Abyssinian_85.jpg",
+      "mask": "trimaps/Abyssinian_85.png"
+    },
+    {
+      "id": "Bengal_61",
+      "label": "cat",
+      "breed_id": 6,
+      "selection_rank": 14,
+      "image": "images/Bengal_61.jpg",
+      "mask": "trimaps/Bengal_61.png"
+    },
+    {
+      "id": "Ragdoll_245",
+      "label": "cat",
+      "breed_id": 27,
+      "selection_rank": 15,
+      "image": "images/Ragdoll_245.jpg",
+      "mask": "trimaps/Ragdoll_245.png"
+    },
+    {
+      "id": "Sphynx_222",
+      "label": "cat",
+      "breed_id": 34,
+      "selection_rank": 16,
+      "image": "images/Sphynx_222.jpg",
+      "mask": "trimaps/Sphynx_222.png"
+    },
+    {
+      "id": "Persian_257",
+      "label": "cat",
+      "breed_id": 24,
+      "selection_rank": 17,
+      "image": "images/Persian_257.jpg",
+      "mask": "trimaps/Persian_257.png"
+    },
+    {
+      "id": "Birman_99",
+      "label": "cat",
+      "breed_id": 7,
+      "selection_rank": 18,
+      "image": "images/Birman_99.jpg",
+      "mask": "trimaps/Birman_99.png"
+    },
+    {
+      "id": "Russian_Blue_79",
+      "label": "cat",
+      "breed_id": 28,
+      "selection_rank": 19,
+      "image": "images/Russian_Blue_79.jpg",
+      "mask": "trimaps/Russian_Blue_79.png"
+    },
+    {
+      "id": "Abyssinian_212",
+      "label": "cat",
+      "breed_id": 1,
+      "selection_rank": 20,
+      "image": "images/Abyssinian_212.jpg",
+      "mask": "trimaps/Abyssinian_212.png"
+    },
+    {
+      "id": "Bengal_31",
+      "label": "cat",
+      "breed_id": 6,
+      "selection_rank": 21,
+      "image": "images/Bengal_31.jpg",
+      "mask": "trimaps/Bengal_31.png"
+    },
+    {
+      "id": "Siamese_52",
+      "label": "cat",
+      "breed_id": 33,
+      "selection_rank": 22,
+      "image": "images/Siamese_52.jpg",
+      "mask": "trimaps/Siamese_52.png"
+    },
+    {
+      "id": "British_Shorthair_212",
+      "label": "cat",
+      "breed_id": 10,
+      "selection_rank": 23,
+      "image": "images/British_Shorthair_212.jpg",
+      "mask": "trimaps/British_Shorthair_212.png"
+    },
+    {
+      "id": "Abyssinian_55",
+      "label": "cat",
+      "breed_id": 1,
+      "selection_rank": 24,
+      "image": "images/Abyssinian_55.jpg",
+      "mask": "trimaps/Abyssinian_55.png"
+    },
+    {
+      "id": "Birman_32",
+      "label": "cat",
+      "breed_id": 7,
+      "selection_rank": 25,
+      "image": "images/Birman_32.jpg",
+      "mask": "trimaps/Birman_32.png"
+    },
+    {
+      "id": "Birman_54",
+      "label": "cat",
+      "breed_id": 7,
+      "selection_rank": 26,
+      "image": "images/Birman_54.jpg",
+      "mask": "trimaps/Birman_54.png"
+    },
+    {
+      "id": "Abyssinian_228",
+      "label": "cat",
+      "breed_id": 1,
+      "selection_rank": 27,
+      "image": "images/Abyssinian_228.jpg",
+      "mask": "trimaps/Abyssinian_228.png"
+    },
+    {
+      "id": "great_pyrenees_46",
+      "label": "dog",
+      "breed_id": 16,
+      "selection_rank": 0,
+      "image": "images/great_pyrenees_46.jpg",
+      "mask": "trimaps/great_pyrenees_46.png"
+    },
+    {
+      "id": "samoyed_60",
+      "label": "dog",
+      "breed_id": 30,
+      "selection_rank": 1,
+      "image": "images/samoyed_60.jpg",
+      "mask": "trimaps/samoyed_60.png"
+    },
+    {
+      "id": "shiba_inu_84",
+      "label": "dog",
+      "breed_id": 32,
+      "selection_rank": 2,
+      "image": "images/shiba_inu_84.jpg",
+      "mask": "trimaps/shiba_inu_84.png"
+    },
+    {
+      "id": "english_cocker_spaniel_200",
+      "label": "dog",
+      "breed_id": 13,
+      "selection_rank": 3,
+      "image": "images/english_cocker_spaniel_200.jpg",
+      "mask": "trimaps/english_cocker_spaniel_200.png"
+    },
+    {
+      "id": "leonberger_71",
+      "label": "dog",
+      "breed_id": 20,
+      "selection_rank": 4,
+      "image": "images/leonberger_71.jpg",
+      "mask": "trimaps/leonberger_71.png"
+    },
+    {
+      "id": "pug_44",
+      "label": "dog",
+      "breed_id": 26,
+      "selection_rank": 5,
+      "image": "images/pug_44.jpg",
+      "mask": "trimaps/pug_44.png"
+    },
+    {
+      "id": "boxer_39",
+      "label": "dog",
+      "breed_id": 9,
+      "selection_rank": 6,
+      "image": "images/boxer_39.jpg",
+      "mask": "trimaps/boxer_39.png"
+    },
+    {
+      "id": "wheaten_terrier_62",
+      "label": "dog",
+      "breed_id": 36,
+      "selection_rank": 7,
+      "image": "images/wheaten_terrier_62.jpg",
+      "mask": "trimaps/wheaten_terrier_62.png"
+    },
+    {
+      "id": "scottish_terrier_191",
+      "label": "dog",
+      "breed_id": 31,
+      "selection_rank": 8,
+      "image": "images/scottish_terrier_191.jpg",
+      "mask": "trimaps/scottish_terrier_191.png"
+    },
+    {
+      "id": "chihuahua_57",
+      "label": "dog",
+      "breed_id": 11,
+      "selection_rank": 9,
+      "image": "images/chihuahua_57.jpg",
+      "mask": "trimaps/chihuahua_57.png"
+    },
+    {
+      "id": "yorkshire_terrier_193",
+      "label": "dog",
+      "breed_id": 37,
+      "selection_rank": 10,
+      "image": "images/yorkshire_terrier_193.jpg",
+      "mask": "trimaps/yorkshire_terrier_193.png"
+    },
+    {
+      "id": "newfoundland_92",
+      "label": "dog",
+      "breed_id": 23,
+      "selection_rank": 11,
+      "image": "images/newfoundland_92.jpg",
+      "mask": "trimaps/newfoundland_92.png"
+    },
+    {
+      "id": "english_cocker_spaniel_35",
+      "label": "dog",
+      "breed_id": 13,
+      "selection_rank": 12,
+      "image": "images/english_cocker_spaniel_35.jpg",
+      "mask": "trimaps/english_cocker_spaniel_35.png"
+    },
+    {
+      "id": "pomeranian_37",
+      "label": "dog",
+      "breed_id": 25,
+      "selection_rank": 13,
+      "image": "images/pomeranian_37.jpg",
+      "mask": "trimaps/pomeranian_37.png"
+    },
+    {
+      "id": "staffordshire_bull_terrier_24",
+      "label": "dog",
+      "breed_id": 35,
+      "selection_rank": 14,
+      "image": "images/staffordshire_bull_terrier_24.jpg",
+      "mask": "trimaps/staffordshire_bull_terrier_24.png"
+    },
+    {
+      "id": "wheaten_terrier_74",
+      "label": "dog",
+      "breed_id": 36,
+      "selection_rank": 15,
+      "image": "images/wheaten_terrier_74.jpg",
+      "mask": "trimaps/wheaten_terrier_74.png"
+    },
+    {
+      "id": "newfoundland_23",
+      "label": "dog",
+      "breed_id": 23,
+      "selection_rank": 16,
+      "image": "images/newfoundland_23.jpg",
+      "mask": "trimaps/newfoundland_23.png"
+    },
+    {
+      "id": "samoyed_7",
+      "label": "dog",
+      "breed_id": 30,
+      "selection_rank": 17,
+      "image": "images/samoyed_7.jpg",
+      "mask": "trimaps/samoyed_7.png"
+    },
+    {
+      "id": "scottish_terrier_24",
+      "label": "dog",
+      "breed_id": 31,
+      "selection_rank": 18,
+      "image": "images/scottish_terrier_24.jpg",
+      "mask": "trimaps/scottish_terrier_24.png"
+    },
+    {
+      "id": "shiba_inu_81",
+      "label": "dog",
+      "breed_id": 32,
+      "selection_rank": 19,
+      "image": "images/shiba_inu_81.jpg",
+      "mask": "trimaps/shiba_inu_81.png"
+    },
+    {
+      "id": "japanese_chin_194",
+      "label": "dog",
+      "breed_id": 18,
+      "selection_rank": 20,
+      "image": "images/japanese_chin_194.jpg",
+      "mask": "trimaps/japanese_chin_194.png"
+    },
+    {
+      "id": "american_pit_bull_terrier_52",
+      "label": "dog",
+      "breed_id": 3,
+      "selection_rank": 21,
+      "image": "images/american_pit_bull_terrier_52.jpg",
+      "mask": "trimaps/american_pit_bull_terrier_52.png"
+    },
+    {
+      "id": "samoyed_198",
+      "label": "dog",
+      "breed_id": 30,
+      "selection_rank": 22,
+      "image": "images/samoyed_198.jpg",
+      "mask": "trimaps/samoyed_198.png"
+    },
+    {
+      "id": "great_pyrenees_72",
+      "label": "dog",
+      "breed_id": 16,
+      "selection_rank": 23,
+      "image": "images/great_pyrenees_72.jpg",
+      "mask": "trimaps/great_pyrenees_72.png"
+    },
+    {
+      "id": "basset_hound_70",
+      "label": "dog",
+      "breed_id": 4,
+      "selection_rank": 24,
+      "image": "images/basset_hound_70.jpg",
+      "mask": "trimaps/basset_hound_70.png"
+    },
+    {
+      "id": "pug_90",
+      "label": "dog",
+      "breed_id": 26,
+      "selection_rank": 25,
+      "image": "images/pug_90.jpg",
+      "mask": "trimaps/pug_90.png"
+    },
+    {
+      "id": "basset_hound_97",
+      "label": "dog",
+      "breed_id": 4,
+      "selection_rank": 26,
+      "image": "images/basset_hound_97.jpg",
+      "mask": "trimaps/basset_hound_97.png"
+    },
+    {
+      "id": "boxer_35",
+      "label": "dog",
+      "breed_id": 9,
+      "selection_rank": 27,
+      "image": "images/boxer_35.jpg",
+      "mask": "trimaps/boxer_35.png"
+    }
+  ],
+  "missing_images": [],
+  "image_archive_md5": "5c4f3ee8e5d25df40f4fd59a7f44e54c",
+  "annotations_archive_md5": "95a8c909bbe2e81eed6a22bccdf3f68f"
+}

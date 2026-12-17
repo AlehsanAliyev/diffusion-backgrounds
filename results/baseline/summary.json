@@ -1,0 +1,234 @@
+{
+  "images": [
+    {
+      "image": "Bengal_42",
+      "label": "cat",
+      "outcomes": {
+        "baseline": {
+          "prediction": "cat",
+          "true_class_margin": 0.001171942101791501,
+          "timestep_margins": [
+            0.0009474270045757294,
+            0.002180442214012146,
+            0.00038795708678662777
+          ],
+          "correct_trials": 11,
+          "total_trials": 12,
+          "max_abs_trial_score_change": null
+        },
+        "repeat": {
+          "prediction": "cat",
+          "true_class_margin": 0.001171942101791501,
+          "timestep_margins": [
+            0.0009474270045757294,
+            0.002180442214012146,
+            0.00038795708678662777
+          ],
+          "correct_trials": 11,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.0
+        },
+        "reverse": {
+          "prediction": "cat",
+          "true_class_margin": 0.001171942101791501,
+          "timestep_margins": [
+            0.0009474270045757294,
+            0.002180442214012146,
+            0.00038795708678662777
+          ],
+          "correct_trials": 11,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.0
+        },
+        "alternate_seed": {
+          "prediction": "cat",
+          "true_class_margin": 0.0015404833635936227,
+          "timestep_margins": [
+            0.0005850307643413544,
+            0.0036878399550914764,
+            0.0003485793713480234
+          ],
+          "correct_trials": 11,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.009406089782714844
+        }
+      },
+      "inference_seconds": 5.137682499975199,
+      "peak_allocated_bytes": 3437862400,
+      "peak_reserved_bytes": 3560964096
+    },
+    {
+      "image": "Birman_49",
+      "label": "cat",
+      "outcomes": {
+        "baseline": {
+          "prediction": "cat",
+          "true_class_margin": 0.0005501582442472286,
+          "timestep_margins": [
+            0.0009602010250091553,
+            0.0005581825971603394,
+            0.0001320911105722189
+          ],
+          "correct_trials": 12,
+          "total_trials": 12,
+          "max_abs_trial_score_change": null
+        },
+        "repeat": {
+          "prediction": "cat",
+          "true_class_margin": 0.0005501582442472286,
+          "timestep_margins": [
+            0.0009602010250091553,
+            0.0005581825971603394,
+            0.0001320911105722189
+          ],
+          "correct_trials": 12,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.0
+        },
+        "reverse": {
+          "prediction": "cat",
+          "true_class_margin": 0.0005501582442472286,
+          "timestep_margins": [
+            0.0009602010250091553,
+            0.0005581825971603394,
+            0.0001320911105722189
+          ],
+          "correct_trials": 12,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.0
+        },
+        "alternate_seed": {
+          "prediction": "cat",
+          "true_class_margin": 0.0007837659989794188,
+          "timestep_margins": [
+            0.000778593122959137,
+            0.00135701522231102,
+            0.00021568965166807175
+          ],
+          "correct_trials": 12,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.0040461719036102295
+        }
+      },
+      "inference_seconds": 5.497804199985694,
+      "peak_allocated_bytes": 3437862400,
+      "peak_reserved_bytes": 3560964096
+    },
+    {
+      "image": "great_pyrenees_46",
+      "label": "dog",
+      "outcomes": {
+        "baseline": {
+          "prediction": "dog",
+          "true_class_margin": 0.0008333490695804358,
+          "timestep_margins": [
+            0.0002721920609474182,
+            0.0017694756388664246,
+            0.0004583795089274645
+          ],
+          "correct_trials": 11,
+          "total_trials": 12,
+          "max_abs_trial_score_change": null
+        },
+        "repeat": {
+          "prediction": "dog",
+          "true_class_margin": 0.0008333490695804358,
+          "timestep_margins": [
+            0.0002721920609474182,
+            0.0017694756388664246,
+            0.0004583795089274645
+          ],
+          "correct_trials": 11,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.0
+        },
+        "reverse": {
+          "prediction": "dog",
+          "true_class_margin": 0.0008333490695804358,
+          "timestep_margins": [
+            0.0002721920609474182,
+            0.0017694756388664246,
+            0.0004583795089274645
+          ],
+          "correct_trials": 11,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.0
+        },
+        "alternate_seed": {
+          "prediction": "dog",
+          "true_class_margin": 0.0008831204225619588,
+          "timestep_margins": [
+            0.0006117373704910278,
+            0.0013508070260286331,
+            0.0006868168711662292
+          ],
+          "correct_trials": 12,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.005945116281509399
+        }
+      },
+      "inference_seconds": 4.638398699986283,
+      "peak_allocated_bytes": 3437862400,
+      "peak_reserved_bytes": 3560964096
+    },
+    {
+      "image": "samoyed_60",
+      "label": "dog",
+      "outcomes": {
+        "baseline": {
+          "prediction": "dog",
+          "true_class_margin": 0.0005806724075227976,
+          "timestep_margins": [
+            0.0003519579768180847,
+            0.0013591945171356201,
+            3.086472861468792e-05
+          ],
+          "correct_trials": 10,
+          "total_trials": 12,
+          "max_abs_trial_score_change": null
+        },
+        "repeat": {
+          "prediction": "dog",
+          "true_class_margin": 0.0005806724075227976,
+          "timestep_margins": [
+            0.0003519579768180847,
+            0.0013591945171356201,
+            3.086472861468792e-05
+          ],
+          "correct_trials": 10,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.0
+        },
+        "reverse": {
+          "prediction": "dog",
+          "true_class_margin": 0.0005806724075227976,
+          "timestep_margins": [
+            0.0003519579768180847,
+            0.0013591945171356201,
+            3.086472861468792e-05
+          ],
+          "correct_trials": 10,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.0
+        },
+        "alternate_seed": {
+          "prediction": "cat",
+          "true_class_margin": -1.0138299937054174e-05,
+          "timestep_margins": [
+            -0.000614166259765625,
+            0.0005237460136413574,
+            6.0005346313118935e-05
+          ],
+          "correct_trials": 5,
+          "total_trials": 12,
+          "max_abs_trial_score_change": 0.006901562213897705
+        }
+      },
+      "inference_seconds": 5.248984799982281,
+      "peak_allocated_bytes": 3437862400,
+      "peak_reserved_bytes": 3560964096
+    }
+  ],
+  "correct": 4,
+  "n": 4
+}

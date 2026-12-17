@@ -1,0 +1,10 @@
+dataset,condition,200,500,800
+imagenet9,mixed_rand,0.35,0.35,0.188888889
+imagenet9,mixed_same,0.4,0.405555556,0.244444444
+imagenet9,original,0.511111111,0.544444444,0.377777778
+imagenetb,BLiP-Caption,0.36,0.47,0.41
+imagenetb,Class-Name,0.57,0.69,0.53
+imagenetb,Texture,0.38,0.32,0.24
+imagenetb,color,0.44,0.39,0.28
+imagenetb,origin,0.49,0.52,0.37
+waterbirds,test,0.6725,0.6675,0.565

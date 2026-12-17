@@ -1,0 +1,2284 @@
+{
+  "labels": [
+    "dog",
+    "bird",
+    "wheeled vehicle",
+    "reptile",
+    "carnivore",
+    "insect",
+    "musical instrument",
+    "primate",
+    "fish"
+  ],
+  "rows": [
+    {
+      "id": "n02093859_15358",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02093859_15358.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02093859_15358_bg_n02033041_09138.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02093859_15358_bg_n02033041_09138.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02093859_15358.npy",
+      "split": "cal"
+    },
+    {
+      "id": "n02112137_06537",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02112137_06537.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02112137_06537_bg_n01518878_46654.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02112137_06537_bg_n01518878_46654.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02112137_06537.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02111277_03242",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02111277_03242.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02111277_03242_bg_n02018795_30878.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02111277_03242_bg_n02018795_30878.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02111277_03242.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02109525_28010",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02109525_28010.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02109525_28010_bg_n02033041_09138.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02109525_28010_bg_n02033041_09138.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02109525_28010.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02109525_47275",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02109525_47275.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02109525_47275_bg_n01534433_03116.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02109525_47275_bg_n01534433_03116.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02109525_47275.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02099712_35794",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02099712_35794.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02099712_35794_bg_n01582220_41135.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02099712_35794_bg_n01582220_41135.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02099712_35794.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02085782_33222",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02085782_33222.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02085782_33222_bg_n01843383_24848.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02085782_33222_bg_n01843383_24848.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02085782_33222.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02104029_14775",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02104029_14775.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02104029_14775_bg_n01534433_01915.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02104029_14775_bg_n01534433_01915.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02104029_14775.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02110063_28070",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02110063_28070.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02110063_28070_bg_n01537544_35735.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02110063_28070_bg_n01537544_35735.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02110063_28070.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02105162_43021",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02105162_43021.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02105162_43021_bg_n01537544_02071.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02105162_43021_bg_n01537544_02071.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02105162_43021.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02104365_42421",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02104365_42421.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02104365_42421_bg_n01560419_42600.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02104365_42421_bg_n01560419_42600.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02104365_42421.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02108089_16299",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02108089_16299.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02108089_16299_bg_n01530575_34864.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02108089_16299_bg_n01530575_34864.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02108089_16299.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02094258_24731",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02094258_24731.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02094258_24731_bg_n01560419_49803.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02094258_24731_bg_n01560419_49803.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02094258_24731.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02110341_02216",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02110341_02216.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02110341_02216_bg_n01860187_33733.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02110341_02216_bg_n01860187_33733.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02110341_02216.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02113186_42210",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02113186_42210.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02113186_42210_bg_n02037110_02779.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02113186_42210_bg_n02037110_02779.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02113186_42210.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02100877_15518",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02100877_15518.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02100877_15518_bg_n02027492_15908.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02100877_15518_bg_n02027492_15908.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02100877_15518.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02102480_13843",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02102480_13843.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02102480_13843_bg_n02051845_03493.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02102480_13843_bg_n02051845_03493.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02102480_13843.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02101006_16085",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02101006_16085.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02101006_16085_bg_n02027492_42858.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02101006_16085_bg_n02027492_42858.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02101006_16085.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02109525_10183",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02109525_10183.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02109525_10183_bg_n01833805_43465.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02109525_10183_bg_n01833805_43465.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02109525_10183.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02110341_32904",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02110341_32904.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02110341_32904_bg_n01824575_18318.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02110341_32904_bg_n01824575_18318.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02110341_32904.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02107908_40909",
+      "label": 0,
+      "group": "dog",
+      "images": {
+        "original": "data/bg_challenge/original/val/00_dog/n02107908_40909.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/00_dog/fg_n02107908_40909_bg_n02002556_00690.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/00_dog/fg_n02107908_40909_bg_n02002556_00690.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/00_dog/n02107908_40909.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01819313_44363",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01819313_44363.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01819313_44363_bg_n03478589_17884.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01819313_44363_bg_n03478589_17884.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01819313_44363.npy",
+      "split": "cal"
+    },
+    {
+      "id": "n01514668_14090",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01514668_14090.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01514668_14090_bg_n04482393_43685.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01514668_14090_bg_n04482393_43685.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01514668_14090.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01608432_30483",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01608432_30483.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01608432_30483_bg_n03599486_29537.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01608432_30483_bg_n03599486_29537.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01608432_30483.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02009912_08035",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02009912_08035.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02009912_08035_bg_n02704792_09179.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02009912_08035_bg_n02704792_09179.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02009912_08035.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02027492_16981",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02027492_16981.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02027492_16981_bg_n03796401_01809.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02027492_16981_bg_n03796401_01809.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02027492_16981.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01592084_23907",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01592084_23907.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01592084_23907_bg_n04509417_19694.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01592084_23907_bg_n04509417_19694.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01592084_23907.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02012849_23069",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02012849_23069.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02012849_23069_bg_n03417042_27110.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02012849_23069_bg_n03417042_27110.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02012849_23069.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01817953_07591",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01817953_07591.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01817953_07591_bg_n04509417_15873.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01817953_07591_bg_n04509417_15873.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01817953_07591.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01622779_26579",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01622779_26579.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01622779_26579_bg_n03785016_37248.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01622779_26579_bg_n03785016_37248.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01622779_26579.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02002556_27901",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02002556_27901.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02002556_27901_bg_n03478589_40225.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02002556_27901_bg_n03478589_40225.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02002556_27901.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01514668_49181",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01514668_49181.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01514668_49181_bg_n02797295_47092.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01514668_49181_bg_n02797295_47092.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01514668_49181.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02051845_03147",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02051845_03147.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02051845_03147_bg_n04465501_48220.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02051845_03147_bg_n04465501_48220.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02051845_03147.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02025239_16164",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02025239_16164.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02025239_16164_bg_n04465501_24074.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02025239_16164_bg_n04465501_24074.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02025239_16164.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02058221_35766",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02058221_35766.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02058221_35766_bg_n04285008_49675.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02058221_35766_bg_n04285008_49675.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02058221_35766.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02037110_37207",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02037110_37207.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02037110_37207_bg_n04509417_35733.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02037110_37207_bg_n04509417_35733.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02037110_37207.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02028035_43420",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02028035_43420.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02028035_43420_bg_n03868242_45432.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02028035_43420_bg_n03868242_45432.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02028035_43420.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01833805_25928",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01833805_25928.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01833805_25928_bg_n03670208_05809.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01833805_25928_bg_n03670208_05809.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01833805_25928.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01532829_48144",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01532829_48144.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01532829_48144_bg_n03100240_22835.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01532829_48144_bg_n03100240_22835.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01532829_48144.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01622779_48175",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01622779_48175.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01622779_48175_bg_n03796401_01809.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01622779_48175_bg_n03796401_01809.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01622779_48175.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01608432_13393",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n01608432_13393.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n01608432_13393_bg_n02704792_15399.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n01608432_13393_bg_n02704792_15399.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n01608432_13393.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02025239_25899",
+      "label": 1,
+      "group": "bird",
+      "images": {
+        "original": "data/bg_challenge/original/val/01_bird/n02025239_25899.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/01_bird/fg_n02025239_25899_bg_n03272562_40246.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/01_bird/fg_n02025239_25899_bg_n03272562_40246.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/01_bird/n02025239_25899.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03444034_19495",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03444034_19495.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03444034_19495_bg_n01740131_25955.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03444034_19495_bg_n01740131_25955.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03444034_19495.npy",
+      "split": "cal"
+    },
+    {
+      "id": "n03272562_46707",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03272562_46707.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03272562_46707_bg_n01675722_26793.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03272562_46707_bg_n01675722_26793.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03272562_46707.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04065272_13724",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n04065272_13724.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n04065272_13724_bg_n01665541_00930.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n04065272_13724_bg_n01665541_00930.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n04065272_13724.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04467665_21567",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n04467665_21567.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n04467665_21567_bg_n01682714_15721.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n04467665_21567_bg_n01682714_15721.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n04467665_21567.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03670208_39264",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03670208_39264.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03670208_39264_bg_n01728920_26548.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03670208_39264_bg_n01728920_26548.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03670208_39264.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03791053_08959",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03791053_08959.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03791053_08959_bg_n01734418_36893.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03791053_08959_bg_n01734418_36893.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03791053_08959.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03770679_16053",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03770679_16053.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03770679_16053_bg_n01667114_41017.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03770679_16053_bg_n01667114_41017.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03770679_16053.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04252225_02276",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n04252225_02276.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n04252225_02276_bg_n01729977_44475.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n04252225_02276_bg_n01729977_44475.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n04252225_02276.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04461696_46121",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n04461696_46121.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n04461696_46121_bg_n01749939_15686.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n04461696_46121_bg_n01749939_15686.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n04461696_46121.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03770679_07374",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03770679_07374.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03770679_07374_bg_n01667114_09231.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03770679_07374_bg_n01667114_09231.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03770679_07374.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03538406_34813",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03538406_34813.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03538406_34813_bg_n01685808_20124.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03538406_34813_bg_n01685808_20124.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03538406_34813.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04252225_22940",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n04252225_22940.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n04252225_22940_bg_n01667114_46803.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n04252225_22940_bg_n01667114_46803.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n04252225_22940.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03670208_33422",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03670208_33422.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03670208_33422_bg_n01734418_27631.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03670208_33422_bg_n01734418_27631.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03670208_33422.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03785016_07346",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03785016_07346.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03785016_07346_bg_n01729977_48574.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03785016_07346_bg_n01729977_48574.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03785016_07346.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03417042_22172",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03417042_22172.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03417042_22172_bg_n01728572_10830.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03417042_22172_bg_n01728572_10830.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03417042_22172.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04204347_24559",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n04204347_24559.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n04204347_24559_bg_n01697457_07934.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n04204347_24559_bg_n01697457_07934.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n04204347_24559.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04310018_33557",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n04310018_33557.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n04310018_33557_bg_n01685808_07084.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n04310018_33557_bg_n01685808_07084.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n04310018_33557.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04509417_45083",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n04509417_45083.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n04509417_45083_bg_n01682714_45157.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n04509417_45083_bg_n01682714_45157.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n04509417_45083.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03868242_30274",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03868242_30274.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03868242_30274_bg_n01685808_10887.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03868242_30274_bg_n01685808_10887.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03868242_30274.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03792782_01661",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n03792782_01661.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n03792782_01661_bg_n01728920_14943.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n03792782_01661_bg_n01728920_14943.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n03792782_01661.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02930766_26747",
+      "label": 2,
+      "group": "wheeled vehicle",
+      "images": {
+        "original": "data/bg_challenge/original/val/02_wheeled vehicle/n02930766_26747.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/02_wheeled vehicle/fg_n02930766_26747_bg_n01685808_06764.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/02_wheeled vehicle/fg_n02930766_26747_bg_n01685808_06764.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/02_wheeled vehicle/n02930766_26747.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01689811_44698",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01689811_44698.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01689811_44698_bg_n02127052_06056.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01689811_44698_bg_n02127052_06056.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01689811_44698.npy",
+      "split": "cal"
+    },
+    {
+      "id": "n01687978_16858",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01687978_16858.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01687978_16858_bg_n02120505_28275.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01687978_16858_bg_n02120505_28275.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01687978_16858.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01749939_44459",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01749939_44459.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01749939_44459_bg_n02444819_07443.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01749939_44459_bg_n02444819_07443.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01749939_44459.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01667114_39441",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01667114_39441.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01667114_39441_bg_n02132136_31906.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01667114_39441_bg_n02132136_31906.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01667114_39441.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01689811_28626",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01689811_28626.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01689811_28626_bg_n02115641_31077.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01689811_28626_bg_n02115641_31077.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01689811_28626.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01675722_24545",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01675722_24545.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01675722_24545_bg_n02444819_29427.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01675722_24545_bg_n02444819_29427.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01675722_24545.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01667778_40314",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01667778_40314.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01667778_40314_bg_n02444819_09656.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01667778_40314_bg_n02444819_09656.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01667778_40314.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01697457_19257",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01697457_19257.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01697457_19257_bg_n02443114_43425.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01697457_19257_bg_n02443114_43425.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01697457_19257.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01737021_25472",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01737021_25472.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01737021_25472_bg_n02115641_12752.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01737021_25472_bg_n02115641_12752.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01737021_25472.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01756291_24609",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01756291_24609.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01756291_24609_bg_n02115641_32652.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01756291_24609_bg_n02115641_32652.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01756291_24609.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01740131_47071",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01740131_47071.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01740131_47071_bg_n02120079_39554.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01740131_47071_bg_n02120079_39554.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01740131_47071.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01748264_13725",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01748264_13725.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01748264_13725_bg_n02133161_04660.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01748264_13725_bg_n02133161_04660.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01748264_13725.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01664065_19100",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01664065_19100.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01664065_19100_bg_n02120079_33625.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01664065_19100_bg_n02120079_33625.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01664065_19100.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01755581_16287",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01755581_16287.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01755581_16287_bg_n02444819_38487.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01755581_16287_bg_n02444819_38487.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01755581_16287.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01697457_49980",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01697457_49980.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01697457_49980_bg_n02134084_44402.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01697457_49980_bg_n02134084_44402.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01697457_49980.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01729322_33392",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01729322_33392.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01729322_33392_bg_n02133161_41522.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01729322_33392_bg_n02133161_41522.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01729322_33392.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01682714_44996",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01682714_44996.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01682714_44996_bg_n02114548_49731.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01682714_44996_bg_n02114548_49731.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01682714_44996.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01694178_29225",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01694178_29225.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01694178_29225_bg_n02119022_31470.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01694178_29225_bg_n02119022_31470.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01694178_29225.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01677366_04622",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01677366_04622.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01677366_04622_bg_n02114712_46849.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01677366_04622_bg_n02114712_46849.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01677366_04622.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01728572_15644",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01728572_15644.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01728572_15644_bg_n02134418_46498.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01728572_15644_bg_n02134418_46498.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01728572_15644.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01728920_09580",
+      "label": 3,
+      "group": "reptile",
+      "images": {
+        "original": "data/bg_challenge/original/val/03_reptile/n01728920_09580.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/03_reptile/fg_n01728920_09580_bg_n02120079_23755.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/03_reptile/fg_n01728920_09580_bg_n02120079_23755.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/03_reptile/n01728920_09580.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02119022_05979",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02119022_05979.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02119022_05979_bg_n02281787_44300.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02119022_05979_bg_n02281787_44300.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02119022_05979.npy",
+      "split": "cal"
+    },
+    {
+      "id": "n02444819_29427",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02444819_29427.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02444819_29427_bg_n02206856_42015.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02444819_29427_bg_n02206856_42015.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02444819_29427.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02120505_34996",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02120505_34996.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02120505_34996_bg_n02277742_01015.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02120505_34996_bg_n02277742_01015.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02120505_34996.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02137549_22241",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02137549_22241.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02137549_22241_bg_n02168699_32989.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02137549_22241_bg_n02168699_32989.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02137549_22241.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02119789_05613",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02119789_05613.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02119789_05613_bg_n02168699_10411.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02119789_05613_bg_n02168699_10411.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02119789_05613.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02115913_25537",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02115913_25537.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02115913_25537_bg_n02256656_08798.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02115913_25537_bg_n02256656_08798.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02115913_25537.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02129165_03788",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02129165_03788.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02129165_03788_bg_n02174001_32303.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02129165_03788_bg_n02174001_32303.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02129165_03788.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02447366_31622",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02447366_31622.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02447366_31622_bg_n02268853_42277.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02447366_31622_bg_n02268853_42277.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02447366_31622.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02114367_15030",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02114367_15030.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02114367_15030_bg_n02167151_41011.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02114367_15030_bg_n02167151_41011.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02114367_15030.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02114367_12840",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02114367_12840.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02114367_12840_bg_n02226429_19820.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02114367_12840_bg_n02226429_19820.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02114367_12840.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02134084_21962",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02134084_21962.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02134084_21962_bg_n02206856_05559.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02134084_21962_bg_n02206856_05559.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02134084_21962.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02114712_09312",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02114712_09312.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02114712_09312_bg_n02281787_13322.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02114712_09312_bg_n02281787_13322.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02114712_09312.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02130308_37412",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02130308_37412.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02130308_37412_bg_n02280649_45102.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02130308_37412_bg_n02280649_45102.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02130308_37412.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02133161_12011",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02133161_12011.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02133161_12011_bg_n02165105_21653.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02133161_12011_bg_n02165105_21653.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02133161_12011.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02510455_06543",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02510455_06543.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02510455_06543_bg_n02168699_17893.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02510455_06543_bg_n02168699_17893.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02510455_06543.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02129165_16765",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02129165_16765.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02129165_16765_bg_n02233338_20454.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02129165_16765_bg_n02233338_20454.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02129165_16765.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02127052_30860",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02127052_30860.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02127052_30860_bg_n02277742_29616.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02127052_30860_bg_n02277742_29616.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02127052_30860.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02114712_45702",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02114712_45702.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02114712_45702_bg_n02268853_10997.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02114712_45702_bg_n02268853_10997.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02114712_45702.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02510455_42190",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02510455_42190.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02510455_42190_bg_n02276258_37056.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02510455_42190_bg_n02276258_37056.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02510455_42190.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02116738_10405",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02116738_10405.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02116738_10405_bg_n02281406_19900.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02116738_10405_bg_n02281406_19900.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02116738_10405.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02127052_06792",
+      "label": 4,
+      "group": "carnivore",
+      "images": {
+        "original": "data/bg_challenge/original/val/04_carnivore/n02127052_06792.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/04_carnivore/fg_n02127052_06792_bg_n02165456_16683.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/04_carnivore/fg_n02127052_06792_bg_n02165456_16683.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/04_carnivore/n02127052_06792.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02268853_35819",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02268853_35819.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02268853_35819_bg_n04487394_06413.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02268853_35819_bg_n04487394_06413.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02268853_35819.npy",
+      "split": "cal"
+    },
+    {
+      "id": "n02279972_06608",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02279972_06608.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02279972_06608_bg_n03272010_48443.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02279972_06608_bg_n03272010_48443.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02279972_06608.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02279972_17836",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02279972_17836.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02279972_17836_bg_n03838899_44768.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02279972_17836_bg_n03838899_44768.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02279972_17836.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02219486_29818",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02219486_29818.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02219486_29818_bg_n03452741_39717.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02219486_29818_bg_n03452741_39717.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02219486_29818.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02277742_30779",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02277742_30779.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02277742_30779_bg_n03884397_41523.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02277742_30779_bg_n03884397_41523.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02277742_30779.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02277742_42734",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02277742_42734.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02277742_42734_bg_n03110669_16723.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02277742_42734_bg_n03110669_16723.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02277742_42734.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02268853_08894",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02268853_08894.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02268853_08894_bg_n04141076_11804.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02268853_08894_bg_n04141076_11804.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02268853_08894.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02167151_05169",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02167151_05169.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02167151_05169_bg_n03272010_00374.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02167151_05169_bg_n03272010_00374.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02167151_05169.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02268443_45703",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02268443_45703.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02268443_45703_bg_n03110669_24650.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02268443_45703_bg_n03110669_24650.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02268443_45703.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02190166_16181",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02190166_16181.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02190166_16181_bg_n04536866_36991.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02190166_16181_bg_n04536866_36991.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02190166_16181.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02168699_35526",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02168699_35526.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02168699_35526_bg_n03372029_02542.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02168699_35526_bg_n03372029_02542.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02168699_35526.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02281406_45771",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02281406_45771.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02281406_45771_bg_n03110669_40493.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02281406_45771_bg_n03110669_40493.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02281406_45771.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02219486_34370",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02219486_34370.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02219486_34370_bg_n04536866_32060.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02219486_34370_bg_n04536866_32060.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02219486_34370.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02174001_03572",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02174001_03572.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02174001_03572_bg_n03394916_04301.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02174001_03572_bg_n03394916_04301.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02174001_03572.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02165456_17398",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02165456_17398.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02165456_17398_bg_n02672831_42479.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02165456_17398_bg_n02672831_42479.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02165456_17398.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02229544_26590",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02229544_26590.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02229544_26590_bg_n03452741_47672.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02229544_26590_bg_n03452741_47672.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02229544_26590.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02259212_10192",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02259212_10192.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02259212_10192_bg_n03721384_20398.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02259212_10192_bg_n03721384_20398.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02259212_10192.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02279972_33925",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02279972_33925.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02279972_33925_bg_n03838899_20445.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02279972_33925_bg_n03838899_20445.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02279972_33925.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02168699_13153",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02168699_13153.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02168699_13153_bg_n03452741_28864.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02168699_13153_bg_n03452741_28864.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02168699_13153.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02233338_19524",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02233338_19524.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02233338_19524_bg_n03838899_21771.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02233338_19524_bg_n03838899_21771.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02233338_19524.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02168699_18106",
+      "label": 5,
+      "group": "insect",
+      "images": {
+        "original": "data/bg_challenge/original/val/05_insect/n02168699_18106.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/05_insect/fg_n02168699_18106_bg_n03840681_41101.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/05_insect/fg_n02168699_18106_bg_n03840681_41101.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/05_insect/n02168699_18106.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03447721_18370",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03447721_18370.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03447721_18370_bg_n02486261_06875.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03447721_18370_bg_n02486261_06875.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03447721_18370.npy",
+      "split": "cal"
+    },
+    {
+      "id": "n04487394_30894",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n04487394_30894.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n04487394_30894_bg_n02492660_16829.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n04487394_30894_bg_n02492660_16829.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n04487394_30894.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03249569_43237",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03249569_43237.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03249569_43237_bg_n02480855_00242.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03249569_43237_bg_n02480855_00242.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03249569_43237.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03272010_38597",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03272010_38597.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03272010_38597_bg_n02493793_45444.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03272010_38597_bg_n02493793_45444.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03272010_38597.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02787622_17811",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n02787622_17811.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n02787622_17811_bg_n02484975_22174.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n02787622_17811_bg_n02484975_22174.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n02787622_17811.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03452741_21188",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03452741_21188.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03452741_21188_bg_n02490219_07182.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03452741_21188_bg_n02490219_07182.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03452741_21188.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02672831_30312",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n02672831_30312.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n02672831_30312_bg_n02493793_18739.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n02672831_30312_bg_n02493793_18739.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n02672831_30312.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03110669_15433",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03110669_15433.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03110669_15433_bg_n02487347_48608.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03110669_15433_bg_n02487347_48608.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03110669_15433.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04536866_47161",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n04536866_47161.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n04536866_47161_bg_n02492035_23531.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n04536866_47161_bg_n02492035_23531.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n04536866_47161.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03447721_09274",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03447721_09274.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03447721_09274_bg_n02493509_00340.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03447721_09274_bg_n02493509_00340.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03447721_09274.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03884397_23767",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03884397_23767.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03884397_23767_bg_n02492035_34322.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03884397_23767_bg_n02492035_34322.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03884397_23767.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04487394_07914",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n04487394_07914.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n04487394_07914_bg_n02493509_14782.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n04487394_07914_bg_n02493509_14782.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n04487394_07914.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03854065_19829",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03854065_19829.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03854065_19829_bg_n02481823_07639.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03854065_19829_bg_n02481823_07639.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03854065_19829.npy",
+      "split": "test"
+    },
+    {
+      "id": "n04141076_49676",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n04141076_49676.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n04141076_49676_bg_n02493793_26757.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n04141076_49676_bg_n02493793_26757.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n04141076_49676.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02672831_05924",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n02672831_05924.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n02672831_05924_bg_n02488702_31100.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n02672831_05924_bg_n02488702_31100.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n02672831_05924.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03838899_17944",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03838899_17944.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03838899_17944_bg_n02486261_35493.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03838899_17944_bg_n02486261_35493.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03838899_17944.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03017168_18301",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03017168_18301.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03017168_18301_bg_n02486261_35493.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03017168_18301_bg_n02486261_35493.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03017168_18301.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02787622_42522",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n02787622_42522.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n02787622_42522_bg_n02483708_13151.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n02787622_42522_bg_n02483708_13151.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n02787622_42522.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03272010_09952",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03272010_09952.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03272010_09952_bg_n02494079_30667.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03272010_09952_bg_n02494079_30667.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03272010_09952.npy",
+      "split": "test"
+    },
+    {
+      "id": "n03447721_11960",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n03447721_11960.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n03447721_11960_bg_n02486410_36238.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n03447721_11960_bg_n02486410_36238.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n03447721_11960.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02676566_08735",
+      "label": 6,
+      "group": "musical instrument",
+      "images": {
+        "original": "data/bg_challenge/original/val/06_musical instrument/n02676566_08735.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/06_musical instrument/fg_n02676566_08735_bg_n02483708_02367.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/06_musical instrument/fg_n02676566_08735_bg_n02483708_02367.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/06_musical instrument/n02676566_08735.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02493509_06931",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02493509_06931.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02493509_06931_bg_n02640242_32979.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02493509_06931_bg_n02640242_32979.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02493509_06931.npy",
+      "split": "cal"
+    },
+    {
+      "id": "n02489166_20217",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02489166_20217.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02489166_20217_bg_n01496331_41248.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02489166_20217_bg_n01496331_41248.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02489166_20217.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02492035_30690",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02492035_30690.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02492035_30690_bg_n02655020_13189.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02492035_30690_bg_n02655020_13189.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02492035_30690.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02489166_03631",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02489166_03631.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02489166_03631_bg_n01491361_07875.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02489166_03631_bg_n01491361_07875.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02489166_03631.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02484975_06791",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02484975_06791.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02484975_06791_bg_n02640242_48433.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02484975_06791_bg_n02640242_48433.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02484975_06791.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02486410_32732",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02486410_32732.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02486410_32732_bg_n02655020_02401.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02486410_32732_bg_n02655020_02401.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02486410_32732.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02480495_28784",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02480495_28784.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02480495_28784_bg_n02536864_32566.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02480495_28784_bg_n02536864_32566.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02480495_28784.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02490219_20215",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02490219_20215.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02490219_20215_bg_n02526121_01595.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02490219_20215_bg_n02526121_01595.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02490219_20215.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02486410_16706",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02486410_16706.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02486410_16706_bg_n02643566_49560.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02486410_16706_bg_n02643566_49560.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02486410_16706.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02490219_12044",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02490219_12044.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02490219_12044_bg_n02655020_44313.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02490219_12044_bg_n02655020_44313.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02490219_12044.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02481823_48741",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02481823_48741.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02481823_48741_bg_n01440764_10306.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02481823_48741_bg_n01440764_10306.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02481823_48741.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02480495_20171",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02480495_20171.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02480495_20171_bg_n02607072_21832.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02480495_20171_bg_n02607072_21832.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02480495_20171.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02500267_10878",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02500267_10878.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02500267_10878_bg_n02536864_02721.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02500267_10878_bg_n02536864_02721.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02500267_10878.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02480855_02530",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02480855_02530.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02480855_02530_bg_n02640242_27400.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02480855_02530_bg_n02640242_27400.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02480855_02530.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02493793_39302",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02493793_39302.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02493793_39302_bg_n01494475_34115.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02493793_39302_bg_n01494475_34115.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02493793_39302.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02486410_39253",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02486410_39253.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02486410_39253_bg_n02640242_32369.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02486410_39253_bg_n02640242_32369.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02486410_39253.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02487347_48855",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02487347_48855.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02487347_48855_bg_n01440764_37375.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02487347_48855_bg_n01440764_37375.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02487347_48855.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02500267_34541",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02500267_34541.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02500267_34541_bg_n02640242_01669.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02500267_34541_bg_n02640242_01669.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02500267_34541.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02500267_14806",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02500267_14806.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02500267_14806_bg_n01498041_42547.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02500267_14806_bg_n01498041_42547.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02500267_14806.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02492660_48688",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02492660_48688.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02492660_48688_bg_n02640242_36026.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02492660_48688_bg_n02640242_36026.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02492660_48688.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02486410_36471",
+      "label": 7,
+      "group": "primate",
+      "images": {
+        "original": "data/bg_challenge/original/val/07_primate/n02486410_36471.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/07_primate/fg_n02486410_36471_bg_n01496331_34971.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/07_primate/fg_n02486410_36471_bg_n01496331_34971.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/07_primate/n02486410_36471.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01484850_02338",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n01484850_02338.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n01484850_02338_bg_n02108000_44430.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n01484850_02338_bg_n02108000_44430.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n01484850_02338.npy",
+      "split": "cal"
+    },
+    {
+      "id": "n02536864_46522",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02536864_46522.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02536864_46522_bg_n02105641_41024.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02536864_46522_bg_n02105641_41024.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02536864_46522.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01494475_37705",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n01494475_37705.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n01494475_37705_bg_n02113624_18755.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n01494475_37705_bg_n02113624_18755.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n01494475_37705.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02655020_17947",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02655020_17947.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02655020_17947_bg_n02096585_14081.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02655020_17947_bg_n02096585_14081.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02655020_17947.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01440764_48969",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n01440764_48969.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n01440764_48969_bg_n02087394_10643.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n01440764_48969_bg_n02087394_10643.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n01440764_48969.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02655020_25174",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02655020_25174.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02655020_25174_bg_n02102973_10049.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02655020_25174_bg_n02102973_10049.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02655020_25174.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01440764_24327",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n01440764_24327.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n01440764_24327_bg_n02109047_41514.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n01440764_24327_bg_n02109047_41514.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n01440764_24327.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01440764_09111",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n01440764_09111.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n01440764_09111_bg_n02105412_10768.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n01440764_09111_bg_n02105412_10768.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n01440764_09111.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02536864_38475",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02536864_38475.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02536864_38475_bg_n02094114_18890.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02536864_38475_bg_n02094114_18890.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02536864_38475.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01440764_30740",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n01440764_30740.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n01440764_30740_bg_n02110958_24249.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n01440764_30740_bg_n02110958_24249.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n01440764_30740.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01494475_39588",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n01494475_39588.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n01494475_39588_bg_n02099712_43089.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n01494475_39588_bg_n02099712_43089.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n01494475_39588.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02607072_21994",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02607072_21994.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02607072_21994_bg_n02113186_39700.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02607072_21994_bg_n02113186_39700.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02607072_21994.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02641379_19516",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02641379_19516.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02641379_19516_bg_n02097474_03485.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02641379_19516_bg_n02097474_03485.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02641379_19516.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01440764_26064",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n01440764_26064.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n01440764_26064_bg_n02101006_23025.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n01440764_26064_bg_n02101006_23025.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n01440764_26064.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02643566_16731",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02643566_16731.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02643566_16731_bg_n02090622_03205.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02643566_16731_bg_n02090622_03205.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02643566_16731.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02514041_13957",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02514041_13957.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02514041_13957_bg_n02095314_23303.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02514041_13957_bg_n02095314_23303.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02514041_13957.npy",
+      "split": "test"
+    },
+    {
+      "id": "n01491361_03204",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n01491361_03204.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n01491361_03204_bg_n02105505_38814.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n01491361_03204_bg_n02105505_38814.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n01491361_03204.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02606052_34051",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02606052_34051.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02606052_34051_bg_n02101556_19919.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02606052_34051_bg_n02101556_19919.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02606052_34051.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02643566_17239",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02643566_17239.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02643566_17239_bg_n02095570_41301.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02643566_17239_bg_n02095570_41301.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02643566_17239.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02607072_01176",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02607072_01176.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02607072_01176_bg_n02088632_28089.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02607072_01176_bg_n02088632_28089.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02607072_01176.npy",
+      "split": "test"
+    },
+    {
+      "id": "n02643566_09165",
+      "label": 8,
+      "group": "fish",
+      "images": {
+        "original": "data/bg_challenge/original/val/08_fish/n02643566_09165.JPEG",
+        "mixed_same": "data/bg_challenge/mixed_same/val/08_fish/fg_n02643566_09165_bg_n02091831_09326.JPEG",
+        "mixed_rand": "data/bg_challenge/mixed_rand/val/08_fish/fg_n02643566_09165_bg_n02091831_09326.JPEG"
+      },
+      "mask": "data/bg_challenge/fg_mask/val/08_fish/n02643566_09165.npy",
+      "split": "test"
+    }
+  ],
+  "mask_source": "released foreground masks"
+}

@@ -1,0 +1,35 @@
+{
+  "completed": 24,
+  "requested": 24,
+  "exclusions": {},
+  "initial_free_bytes": 7396655104,
+  "gpu_total_bytes": 8585216000,
+  "load_seconds": 11.361950299993623,
+  "session_images": 10,
+  "session_unet_calls": 1200,
+  "session_inference_seconds": 678.4587685000442,
+  "peak_allocated_bytes": 3447098880,
+  "peak_reserved_bytes": 3563061248,
+  "sessions": [
+    {
+      "initial_free_bytes": 7396655104,
+      "gpu_total_bytes": 8585216000,
+      "load_seconds": 10.953419199999189,
+      "session_images": 4,
+      "session_unet_calls": 480,
+      "session_inference_seconds": 297.20861430003424,
+      "peak_allocated_bytes": 3447098880,
+      "peak_reserved_bytes": 3563061248
+    },
+    {
+      "initial_free_bytes": 7396655104,
+      "gpu_total_bytes": 8585216000,
+      "load_seconds": 11.361950299993623,
+      "session_images": 10,
+      "session_unet_calls": 1200,
+      "session_inference_seconds": 678.4587685000442,
+      "peak_allocated_bytes": 3447098880,
+      "peak_reserved_bytes": 3563061248
+    }
+  ]
+}

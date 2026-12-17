@@ -1,0 +1,128 @@
+{
+  "selected": [
+    [
+      "early",
+      0.0
+    ],
+    [
+      "attention",
+      0.1
+    ]
+  ],
+  "calibration": [
+    {
+      "layer": "base",
+      "alpha": 1.0,
+      "accuracy": 0.5555555555555556,
+      "margin": -4.9744974131937383e-05
+    },
+    {
+      "layer": "early",
+      "alpha": 0.0,
+      "accuracy": 0.8518518518518519,
+      "margin": 0.00025883090486865227
+    },
+    {
+      "layer": "early",
+      "alpha": 0.25,
+      "accuracy": 0.6666666666666666,
+      "margin": 0.00011234537318900934
+    },
+    {
+      "layer": "early",
+      "alpha": 0.5,
+      "accuracy": 0.6296296296296297,
+      "margin": 3.417054720131002e-05
+    },
+    {
+      "layer": "early",
+      "alpha": 0.75,
+      "accuracy": 0.5185185185185185,
+      "margin": -0.00010931711459969417
+    },
+    {
+      "layer": "early",
+      "alpha": 1.0,
+      "accuracy": 0.5555555555555556,
+      "margin": -4.9744974131937383e-05
+    },
+    {
+      "layer": "middle",
+      "alpha": 0.0,
+      "accuracy": 0.5185185185185185,
+      "margin": -2.3826657805916158e-05
+    },
+    {
+      "layer": "middle",
+      "alpha": 0.25,
+      "accuracy": 0.5555555555555556,
+      "margin": -3.057142236718219e-05
+    },
+    {
+      "layer": "middle",
+      "alpha": 0.5,
+      "accuracy": 0.5555555555555556,
+      "margin": -3.4051245929279474e-05
+    },
+    {
+      "layer": "middle",
+      "alpha": 0.75,
+      "accuracy": 0.5555555555555556,
+      "margin": -4.133959243326994e-05
+    },
+    {
+      "layer": "middle",
+      "alpha": 1.0,
+      "accuracy": 0.5555555555555556,
+      "margin": -4.9744974131937383e-05
+    },
+    {
+      "layer": "late",
+      "alpha": 0.0,
+      "accuracy": 0.18518518518518517,
+      "margin": -0.0009547313790262475
+    },
+    {
+      "layer": "late",
+      "alpha": 0.25,
+      "accuracy": 0.2962962962962963,
+      "margin": -0.0005874631949412977
+    },
+    {
+      "layer": "late",
+      "alpha": 0.5,
+      "accuracy": 0.3333333333333333,
+      "margin": -0.00014763739373949044
+    },
+    {
+      "layer": "late",
+      "alpha": 0.75,
+      "accuracy": 0.5185185185185185,
+      "margin": -3.7734569222842386e-05
+    },
+    {
+      "layer": "late",
+      "alpha": 1.0,
+      "accuracy": 0.5555555555555556,
+      "margin": -4.9744974131937383e-05
+    },
+    {
+      "layer": "attention",
+      "alpha": 1.0,
+      "accuracy": 0.5555555555555556,
+      "margin": -4.9744974131937383e-05
+    },
+    {
+      "layer": "attention",
+      "alpha": 0.5,
+      "accuracy": 0.5555555555555556,
+      "margin": -3.6907106362007795e-05
+    },
+    {
+      "layer": "attention",
+      "alpha": 0.1,
+      "accuracy": 0.5925925925925926,
+      "margin": -1.1029319814696179e-05
+    }
+  ]
+}

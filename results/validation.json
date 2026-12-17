@@ -1,0 +1,35 @@
+{
+  "heldout_cases_verified": [
+    "Abyssinian_85",
+    "Abyssinian_97",
+    "Bengal_197",
+    "Bengal_24",
+    "Bengal_25",
+    "Bengal_88",
+    "boxer_39",
+    "chihuahua_57",
+    "Egyptian_Mau_221",
+    "english_cocker_spaniel_200",
+    "english_cocker_spaniel_35",
+    "leonberger_71",
+    "Maine_Coon_80",
+    "newfoundland_92",
+    "Persian_68",
+    "Persian_77",
+    "pomeranian_37",
+    "pug_44",
+    "Ragdoll_35",
+    "scottish_terrier_191",
+    "shiba_inu_84",
+    "Siamese_21",
+    "wheaten_terrier_62",
+    "yorkshire_terrier_193"
+  ],
+  "checks": [
+    "finite per-draw class error maps and exact expected dimensions",
+    "raw spatial score reduction within 1e-7 of saved summary",
+    "all eight shifted masks preserve foreground area for every image",
+    "both latent interventions preserve each protected foreground cell exactly",
+    "foreground prediction-change map reduces to the reported result for every latent pair"
+  ]
+}

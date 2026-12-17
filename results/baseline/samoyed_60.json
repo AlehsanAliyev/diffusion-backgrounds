@@ -1,0 +1,391 @@
+{
+  "model": "sd2-community/stable-diffusion-2-1-base",
+  "revision": "4e63672c03103b6c636b8fb4119ba982469b2955",
+  "model_dir": "models/sd2-base-4e63672c03103b6c636b8fb4119ba982469b2955",
+  "environment": {
+    "python": "3.11.7",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch_cuda": "11.8",
+    "packages": {
+      "torch": "2.5.1+cu118",
+      "diffusers": "0.33.1",
+      "transformers": "4.51.3",
+      "huggingface-hub": "0.30.2",
+      "accelerate": "1.6.0",
+      "safetensors": "0.5.3",
+      "numpy": "2.2.6",
+      "pillow": "11.2.1"
+    }
+  },
+  "initial_free_bytes": 7396655104,
+  "gpu_total_bytes": 8585216000,
+  "image": "data\\oxford-pets\\images\\samoyed_60.jpg",
+  "image_sha256": "92caf9474cb987c9b363c9a3b057e27e1275c5911a92e4c0353021eeba3028f3",
+  "true_label": "dog",
+  "load_seconds": 7.350484299997333,
+  "encode_seconds": 0.8771720000077039,
+  "preprocessing": "EXIF transpose, RGB, 512px bicubic center crop, [-1, 1], VAE mode fp32",
+  "scheduler": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.00085,
+    "beta_end": 0.012,
+    "beta_schedule": "scaled_linear",
+    "trained_betas": null,
+    "variance_type": "fixed_small",
+    "clip_sample": false,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "clip_sample_range": 1.0,
+    "sample_max_value": 1.0,
+    "timestep_spacing": "leading",
+    "steps_offset": 1,
+    "rescale_betas_zero_snr": false,
+    "_use_default_values": [
+      "sample_max_value",
+      "clip_sample_range",
+      "dynamic_thresholding_ratio",
+      "variance_type",
+      "thresholding",
+      "rescale_betas_zero_snr",
+      "timestep_spacing"
+    ],
+    "skip_prk_steps": true,
+    "set_alpha_to_one": false,
+    "_class_name": "DDPMScheduler",
+    "_diffusers_version": "0.10.0.dev0"
+  },
+  "baseline": {
+    "labels": [
+      "cat",
+      "dog"
+    ],
+    "prompts": [
+      "a photo of a cat",
+      "a photo of a dog"
+    ],
+    "seed": 42,
+    "timesteps": [
+      200,
+      500,
+      800
+    ],
+    "trials": 4,
+    "match_noise_across_timesteps": false,
+    "trial_scores": [
+      [
+        [
+          0.2650585472583771,
+          0.26483625173568726
+        ],
+        [
+          0.2729130983352661,
+          0.2721569836139679
+        ],
+        [
+          0.2684674859046936,
+          0.26832056045532227
+        ],
+        [
+          0.27239784598350525,
+          0.2721153497695923
+        ]
+      ],
+      [
+        [
+          0.08310174942016602,
+          0.08123612403869629
+        ],
+        [
+          0.08395535498857498,
+          0.08311118185520172
+        ],
+        [
+          0.08373227715492249,
+          0.08293198049068451
+        ],
+        [
+          0.08706162869930267,
+          0.08513494580984116
+        ]
+      ],
+      [
+        [
+          0.015139581635594368,
+          0.015113121829926968
+        ],
+        [
+          0.014163639396429062,
+          0.014178289100527763
+        ],
+        [
+          0.013965917751193047,
+          0.013839827850461006
+        ],
+        [
+          0.014844456687569618,
+          0.014858897775411606
+        ]
+      ]
+    ],
+    "scores": [
+      0.12290012836456299,
+      0.12231945991516113
+    ],
+    "prediction": "dog",
+    "unet_calls": 24,
+    "inference_seconds": 5.248984799982281
+  },
+  "baseline_memory": {
+    "peak_allocated_bytes": 3437862400,
+    "peak_reserved_bytes": 3560964096
+  },
+  "validation": {
+    "repeat": {
+      "labels": [
+        "cat",
+        "dog"
+      ],
+      "prompts": [
+        "a photo of a cat",
+        "a photo of a dog"
+      ],
+      "seed": 42,
+      "timesteps": [
+        200,
+        500,
+        800
+      ],
+      "trials": 4,
+      "match_noise_across_timesteps": false,
+      "trial_scores": [
+        [
+          [
+            0.2650585472583771,
+            0.26483625173568726
+          ],
+          [
+            0.2729130983352661,
+            0.2721569836139679
+          ],
+          [
+            0.2684674859046936,
+            0.26832056045532227
+          ],
+          [
+            0.27239784598350525,
+            0.2721153497695923
+          ]
+        ],
+        [
+          [
+            0.08310174942016602,
+            0.08123612403869629
+          ],
+          [
+            0.08395535498857498,
+            0.08311118185520172
+          ],
+          [
+            0.08373227715492249,
+            0.08293198049068451
+          ],
+          [
+            0.08706162869930267,
+            0.08513494580984116
+          ]
+        ],
+        [
+          [
+            0.015139581635594368,
+            0.015113121829926968
+          ],
+          [
+            0.014163639396429062,
+            0.014178289100527763
+          ],
+          [
+            0.013965917751193047,
+            0.013839827850461006
+          ],
+          [
+            0.014844456687569618,
+            0.014858897775411606
+          ]
+        ]
+      ],
+      "scores": [
+        0.12290012836456299,
+        0.12231945991516113
+      ],
+      "prediction": "dog",
+      "unet_calls": 24,
+      "inference_seconds": 4.45325199997751,
+      "max_abs_trial_score_change": 0.0
+    },
+    "reverse": {
+      "labels": [
+        "dog",
+        "cat"
+      ],
+      "prompts": [
+        "a photo of a dog",
+        "a photo of a cat"
+      ],
+      "seed": 42,
+      "timesteps": [
+        200,
+        500,
+        800
+      ],
+      "trials": 4,
+      "match_noise_across_timesteps": false,
+      "trial_scores": [
+        [
+          [
+            0.26483625173568726,
+            0.2650585472583771
+          ],
+          [
+            0.2721569836139679,
+            0.2729130983352661
+          ],
+          [
+            0.26832056045532227,
+            0.2684674859046936
+          ],
+          [
+            0.2721153497695923,
+            0.27239784598350525
+          ]
+        ],
+        [
+          [
+            0.08123612403869629,
+            0.08310174942016602
+          ],
+          [
+            0.08311118185520172,
+            0.08395535498857498
+          ],
+          [
+            0.08293198049068451,
+            0.08373227715492249
+          ],
+          [
+            0.08513494580984116,
+            0.08706162869930267
+          ]
+        ],
+        [
+          [
+            0.015113121829926968,
+            0.015139581635594368
+          ],
+          [
+            0.014178289100527763,
+            0.014163639396429062
+          ],
+          [
+            0.013839827850461006,
+            0.013965917751193047
+          ],
+          [
+            0.014858897775411606,
+            0.014844456687569618
+          ]
+        ]
+      ],
+      "scores": [
+        0.12231945991516113,
+        0.12290012836456299
+      ],
+      "prediction": "dog",
+      "unet_calls": 24,
+      "inference_seconds": 4.401639200019417,
+      "max_abs_trial_score_change": 0.0
+    },
+    "alternate_seed": {
+      "labels": [
+        "cat",
+        "dog"
+      ],
+      "prompts": [
+        "a photo of a cat",
+        "a photo of a dog"
+      ],
+      "seed": 43,
+      "timesteps": [
+        200,
+        500,
+        800
+      ],
+      "trials": 4,
+      "match_noise_across_timesteps": false,
+      "trial_scores": [
+        [
+          [
+            0.2670508623123169,
+            0.26856499910354614
+          ],
+          [
+            0.2660115361213684,
+            0.2667120099067688
+          ],
+          [
+            0.26904645562171936,
+            0.26901674270629883
+          ],
+          [
+            0.27347636222839355,
+            0.27374812960624695
+          ]
+        ],
+        [
+          [
+            0.0836385041475296,
+            0.0832955464720726
+          ],
+          [
+            0.08168525248765945,
+            0.08171643316745758
+          ],
+          [
+            0.08435982465744019,
+            0.08214075863361359
+          ],
+          [
+            0.08291395008563995,
+            0.08334980905056
+          ]
+        ],
+        [
+          [
+            0.014311164617538452,
+            0.01398271694779396
+          ],
+          [
+            0.013843361288309097,
+            0.013894939795136452
+          ],
+          [
+            0.013781126588582993,
+            0.013853657059371471
+          ],
+          [
+            0.014177919365465641,
+            0.014142236672341824
+          ]
+        ]
+      ],
+      "scores": [
+        0.12202471494674683,
+        0.12203484773635864
+      ],
+      "prediction": "cat",
+      "unet_calls": 24,
+      "inference_seconds": 4.7020423999929335,
+      "max_abs_trial_score_change": 0.006901562213897705
+    }
+  }
+}

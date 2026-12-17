@@ -1,0 +1,74 @@
+{
+  "model": "sd2-community/stable-diffusion-2-1-base",
+  "revision": "4e63672c03103b6c636b8fb4119ba982469b2955",
+  "model_dir": "models/sd2-base-4e63672c03103b6c636b8fb4119ba982469b2955",
+  "source_manifest": "data\\oxford-pets\\manifest.json",
+  "source_manifest_sha256": "59944543f5cab21f92cbb05ac6c0e30d5412d2cfc70a50f0f4483ee734929e37",
+  "labels": [
+    "cat",
+    "dog"
+  ],
+  "seed": 43,
+  "timesteps": [
+    200,
+    500,
+    800
+  ],
+  "trials": 4,
+  "backgrounds": {
+    "data\\backgrounds\\brick.png": "7966caf324f6ba843118d98f7a07746d22f6a343430add0233eca5f6eaaa8fcf",
+    "data\\backgrounds\\grass.png": "b6b6022426b38936c43a4ac09635cd78af074e90f42ffa8227ac8b7452d39f89"
+  },
+  "start_rank": 2,
+  "stop_rank": 4,
+  "check_no_op": false,
+  "environment": {
+    "python": "3.11.7",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "torch_cuda": "11.8",
+    "packages": {
+      "torch": "2.5.1+cu118",
+      "diffusers": "0.33.1",
+      "transformers": "4.51.3",
+      "huggingface-hub": "0.30.2",
+      "accelerate": "1.6.0",
+      "safetensors": "0.5.3",
+      "numpy": "2.2.6",
+      "pillow": "11.2.1"
+    }
+  },
+  "preprocessing": "EXIF-aligned RGB and trimap center crop; bicubic RGB and nearest trimap",
+  "mask_definition": "Trimap 1 plus outline 3, area pooled to latent grid; protect any covered site",
+  "raw_map_axes": [
+    "timestep",
+    "trial",
+    "candidate_class",
+    "latent_y",
+    "latent_x"
+  ],
+  "prompts": [
+    "a photo of a cat",
+    "a photo of a dog"
+  ],
+  "scheduler": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.00085,
+    "beta_end": 0.012,
+    "beta_schedule": "scaled_linear",
+    "trained_betas": null,
+    "variance_type": "fixed_small",
+    "clip_sample": false,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "clip_sample_range": 1.0,
+    "sample_max_value": 1.0,
+    "timestep_spacing": "leading",
+    "steps_offset": 1,
+    "rescale_betas_zero_snr": false,
+    "skip_prk_steps": true,
+    "set_alpha_to_one": false,
+    "_class_name": "DDPMScheduler",
+    "_diffusers_version": "0.10.0.dev0"
+  }
+}

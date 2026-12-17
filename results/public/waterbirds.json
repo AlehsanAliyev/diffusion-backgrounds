@@ -1,0 +1,4009 @@
+{
+  "labels": [
+    "landbird",
+    "waterbird"
+  ],
+  "rows": [
+    {
+      "id": "4825",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/4825.png",
+      "images": {
+        "test": "data/wb/083.White_breasted_Kingfisher/White_Breasted_Kingfisher_0045_73600.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9034",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9034.png",
+      "images": {
+        "test": "data/wb/154.Red_eyed_Vireo/Red_Eyed_Vireo_0065_157019.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "610",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/610.png",
+      "images": {
+        "test": "data/wb/012.Yellow_headed_Blackbird/Yellow_Headed_Blackbird_0065_8481.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11131",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/11131.png",
+      "images": {
+        "test": "data/wb/189.Red_bellied_Woodpecker/Red_Bellied_Woodpecker_0123_182116.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11587",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/11587.png",
+      "images": {
+        "test": "data/wb/197.Marsh_Wren/Marsh_Wren_0051_188260.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11297",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/11297.png",
+      "images": {
+        "test": "data/wb/192.Downy_Woodpecker/Downy_Woodpecker_0025_184545.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5626",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/5626.png",
+      "images": {
+        "test": "data/wb/097.Orchard_Oriole/Orchard_Oriole_0077_91651.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10057",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10057.png",
+      "images": {
+        "test": "data/wb/171.Myrtle_Warbler/Myrtle_Warbler_0044_166852.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10856",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10856.png",
+      "images": {
+        "test": "data/wb/185.Bohemian_Waxwing/Bohemian_Waxwing_0037_796638.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10192",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10192.png",
+      "images": {
+        "test": "data/wb/174.Palm_Warbler/Palm_Warbler_0051_169487.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9420",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9420.png",
+      "images": {
+        "test": "data/wb/161.Blue_winged_Warbler/Blue_Winged_Warbler_0057_162085.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "519",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/519.png",
+      "images": {
+        "test": "data/wb/010.Red_winged_Blackbird/Red_Winged_Blackbird_0088_4007.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6888",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6888.png",
+      "images": {
+        "test": "data/wb/118.House_Sparrow/House_Sparrow_0127_111935.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5715",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/5715.png",
+      "images": {
+        "test": "data/wb/098.Scott_Oriole/Scott_Oriole_0055_795825.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8175",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8175.png",
+      "images": {
+        "test": "data/wb/140.Summer_Tanager/Summer_Tanager_0059_140582.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8033",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8033.png",
+      "images": {
+        "test": "data/wb/137.Cliff_Swallow/Cliff_Swallow_0033_133836.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "689",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/689.png",
+      "images": {
+        "test": "data/wb/013.Bobolink/Bobolink_0128_9947.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10847",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10847.png",
+      "images": {
+        "test": "data/wb/185.Bohemian_Waxwing/Bohemian_Waxwing_0104_177676.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2265",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/2265.png",
+      "images": {
+        "test": "data/wb/040.Olive_sided_Flycatcher/Olive_Sided_Flycatcher_0079_30662.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8148",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8148.png",
+      "images": {
+        "test": "data/wb/139.Scarlet_Tanager/Scarlet_Tanager_0065_138683.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6628",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6628.png",
+      "images": {
+        "test": "data/wb/114.Black_throated_Sparrow/Black_Throated_Sparrow_0015_107079.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6609",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6609.png",
+      "images": {
+        "test": "data/wb/113.Baird_Sparrow/Baird_Sparrow_0050_787316.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4255",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/4255.png",
+      "images": {
+        "test": "data/wb/073.Blue_Jay/Blue_Jay_0050_62974.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8809",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8809.png",
+      "images": {
+        "test": "data/wb/150.Sage_Thrasher/Sage_Thrasher_0009_155463.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9837",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9837.png",
+      "images": {
+        "test": "data/wb/168.Kentucky_Warbler/Kentucky_Warbler_0014_165336.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9010",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9010.png",
+      "images": {
+        "test": "data/wb/154.Red_eyed_Vireo/Red_Eyed_Vireo_0138_156798.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8811",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8811.png",
+      "images": {
+        "test": "data/wb/150.Sage_Thrasher/Sage_Thrasher_0016_155566.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8984",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8984.png",
+      "images": {
+        "test": "data/wb/153.Philadelphia_Vireo/Philadelphia_Vireo_0058_156558.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7385",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/7385.png",
+      "images": {
+        "test": "data/wb/126.Nelson_Sharp_tailed_Sparrow/Nelson_Sharp_Tailed_Sparrow_0070_796925.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8697",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8697.png",
+      "images": {
+        "test": "data/wb/148.Green_tailed_Towhee/Green_Tailed_Towhee_0110_154868.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9643",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9643.png",
+      "images": {
+        "test": "data/wb/164.Cerulean_Warbler/Cerulean_Warbler_0028_163302.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6119",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6119.png",
+      "images": {
+        "test": "data/wb/105.Whip_poor_Will/Whip_Poor_Will_0027_796441.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10971",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10971.png",
+      "images": {
+        "test": "data/wb/187.American_Three_toed_Woodpecker/American_Three_Toed_Woodpecker_0040_796180.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10048",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10048.png",
+      "images": {
+        "test": "data/wb/171.Myrtle_Warbler/Myrtle_Warbler_0061_166816.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2076",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/2076.png",
+      "images": {
+        "test": "data/wb/037.Acadian_Flycatcher/Acadian_Flycatcher_0034_795583.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7749",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/7749.png",
+      "images": {
+        "test": "data/wb/133.White_throated_Sparrow/White_Throated_Sparrow_0082_129048.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7019",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/7019.png",
+      "images": {
+        "test": "data/wb/120.Fox_Sparrow/Fox_Sparrow_0054_114541.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2039",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/2039.png",
+      "images": {
+        "test": "data/wb/036.Northern_Flicker/Northern_Flicker_0108_28502.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7625",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/7625.png",
+      "images": {
+        "test": "data/wb/130.Tree_Sparrow/Tree_Sparrow_0128_123979.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5283",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/5283.png",
+      "images": {
+        "test": "data/wb/091.Mockingbird/Mockingbird_0025_79935.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3146",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/3146.png",
+      "images": {
+        "test": "data/wb/055.Evening_Grosbeak/Evening_Grosbeak_0036_37978.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10147",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10147.png",
+      "images": {
+        "test": "data/wb/173.Orange_crowned_Warbler/Orange_Crowned_Warbler_0088_168052.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "543",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/543.png",
+      "images": {
+        "test": "data/wb/010.Red_winged_Blackbird/Red_Winged_Blackbird_0078_5372.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10387",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10387.png",
+      "images": {
+        "test": "data/wb/177.Prothonotary_Warbler/Prothonotary_Warbler_0018_174196.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11775",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/11775.png",
+      "images": {
+        "test": "data/wb/200.Common_Yellowthroat/Common_Yellowthroat_0029_190403.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6541",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6541.png",
+      "images": {
+        "test": "data/wb/112.Great_Grey_Shrike/Great_Grey_Shrike_0025_106622.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9270",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9270.png",
+      "images": {
+        "test": "data/wb/158.Bay_breasted_Warbler/Bay_Breasted_Warbler_0031_797137.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5574",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/5574.png",
+      "images": {
+        "test": "data/wb/096.Hooded_Oriole/Hooded_Oriole_0127_90200.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11079",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/11079.png",
+      "images": {
+        "test": "data/wb/189.Red_bellied_Woodpecker/Red_Bellied_Woodpecker_0025_180756.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11230",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/11230.png",
+      "images": {
+        "test": "data/wb/191.Red_headed_Woodpecker/Red_Headed_Woodpecker_0067_183710.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6279",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6279.png",
+      "images": {
+        "test": "data/wb/108.White_necked_Raven/White_Necked_Raven_0015_102593.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8030",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8030.png",
+      "images": {
+        "test": "data/wb/137.Cliff_Swallow/Cliff_Swallow_0085_134338.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6862",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6862.png",
+      "images": {
+        "test": "data/wb/118.House_Sparrow/House_Sparrow_0068_113247.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4579",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/4579.png",
+      "images": {
+        "test": "data/wb/079.Belted_Kingfisher/Belted_Kingfisher_0009_70536.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10719",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10719.png",
+      "images": {
+        "test": "data/wb/182.Yellow_Warbler/Yellow_Warbler_0017_176888.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "560",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/560.png",
+      "images": {
+        "test": "data/wb/011.Rusty_Blackbird/Rusty_Blackbird_0075_6717.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "457",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/457.png",
+      "images": {
+        "test": "data/wb/009.Brewer_Blackbird/Brewer_Blackbird_0080_2234.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1873",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/1873.png",
+      "images": {
+        "test": "data/wb/033.Yellow_billed_Cuckoo/Yellow_Billed_Cuckoo_0067_26878.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "454",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/454.png",
+      "images": {
+        "test": "data/wb/009.Brewer_Blackbird/Brewer_Blackbird_0104_2230.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10865",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10865.png",
+      "images": {
+        "test": "data/wb/185.Bohemian_Waxwing/Bohemian_Waxwing_0057_177784.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9309",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9309.png",
+      "images": {
+        "test": "data/wb/159.Black_and_white_Warbler/Black_And_White_Warbler_0002_160376.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2268",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/2268.png",
+      "images": {
+        "test": "data/wb/040.Olive_sided_Flycatcher/Olive_Sided_Flycatcher_0050_796878.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4949",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/4949.png",
+      "images": {
+        "test": "data/wb/085.Horned_Lark/Horned_Lark_0075_74126.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9049",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9049.png",
+      "images": {
+        "test": "data/wb/154.Red_eyed_Vireo/Red_Eyed_Vireo_0025_157173.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7989",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/7989.png",
+      "images": {
+        "test": "data/wb/137.Cliff_Swallow/Cliff_Swallow_0098_133130.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2209",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/2209.png",
+      "images": {
+        "test": "data/wb/039.Least_Flycatcher/Least_Flycatcher_0004_30140.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6992",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6992.png",
+      "images": {
+        "test": "data/wb/120.Fox_Sparrow/Fox_Sparrow_0013_114344.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3299",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/3299.png",
+      "images": {
+        "test": "data/wb/057.Rose_breasted_Grosbeak/Rose_Breasted_Grosbeak_0087_39280.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5580",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/5580.png",
+      "images": {
+        "test": "data/wb/096.Hooded_Oriole/Hooded_Oriole_0072_90298.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1576",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/1576.png",
+      "images": {
+        "test": "data/wb/028.Brown_Creeper/Brown_Creeper_0057_24529.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9175",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9175.png",
+      "images": {
+        "test": "data/wb/157.Yellow_throated_Vireo/Yellow_Throated_Vireo_0085_159580.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10807",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10807.png",
+      "images": {
+        "test": "data/wb/184.Louisiana_Waterthrush/Louisiana_Waterthrush_0079_795252.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5585",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/5585.png",
+      "images": {
+        "test": "data/wb/096.Hooded_Oriole/Hooded_Oriole_0095_90337.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3099",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/3099.png",
+      "images": {
+        "test": "data/wb/054.Blue_Grosbeak/Blue_Grosbeak_0106_36986.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9728",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9728.png",
+      "images": {
+        "test": "data/wb/166.Golden_winged_Warbler/Golden_Winged_Warbler_0081_164487.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3211",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/3211.png",
+      "images": {
+        "test": "data/wb/056.Pine_Grosbeak/Pine_Grosbeak_0032_38473.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9246",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9246.png",
+      "images": {
+        "test": "data/wb/158.Bay_breasted_Warbler/Bay_Breasted_Warbler_0019_159871.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6903",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6903.png",
+      "images": {
+        "test": "data/wb/118.House_Sparrow/House_Sparrow_0061_112795.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7365",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/7365.png",
+      "images": {
+        "test": "data/wb/126.Nelson_Sharp_tailed_Sparrow/Nelson_Sharp_Tailed_Sparrow_0037_117986.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2242",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/2242.png",
+      "images": {
+        "test": "data/wb/040.Olive_sided_Flycatcher/Olive_Sided_Flycatcher_0026_30525.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10201",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10201.png",
+      "images": {
+        "test": "data/wb/174.Palm_Warbler/Palm_Warbler_0106_169571.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "932",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/932.png",
+      "images": {
+        "test": "data/wb/017.Cardinal/Cardinal_0001_17057.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5759",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/5759.png",
+      "images": {
+        "test": "data/wb/099.Ovenbird/Ovenbird_0044_92828.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "553",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/553.png",
+      "images": {
+        "test": "data/wb/011.Rusty_Blackbird/Rusty_Blackbird_0109_6698.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4698",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/4698.png",
+      "images": {
+        "test": "data/wb/081.Pied_Kingfisher/Pied_Kingfisher_0116_71900.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2744",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/2744.png",
+      "images": {
+        "test": "data/wb/048.European_Goldfinch/European_Goldfinch_0077_33346.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7134",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/7134.png",
+      "images": {
+        "test": "data/wb/122.Harris_Sparrow/Harris_Sparrow_0021_116399.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9127",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9127.png",
+      "images": {
+        "test": "data/wb/156.White_eyed_Vireo/White_Eyed_Vireo_0049_158835.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1715",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/1715.png",
+      "images": {
+        "test": "data/wb/031.Black_billed_Cuckoo/Black_Billed_Cuckoo_0015_26208.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11597",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/11597.png",
+      "images": {
+        "test": "data/wb/197.Marsh_Wren/Marsh_Wren_0080_188812.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11285",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/11285.png",
+      "images": {
+        "test": "data/wb/192.Downy_Woodpecker/Downy_Woodpecker_0036_184048.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6814",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/6814.png",
+      "images": {
+        "test": "data/wb/117.Clay_colored_Sparrow/Clay_Colored_Sparrow_0010_797262.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8979",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8979.png",
+      "images": {
+        "test": "data/wb/153.Philadelphia_Vireo/Philadelphia_Vireo_0035_156596.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "800",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/800.png",
+      "images": {
+        "test": "data/wb/015.Lazuli_Bunting/Lazuli_Bunting_0076_14662.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8795",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/8795.png",
+      "images": {
+        "test": "data/wb/150.Sage_Thrasher/Sage_Thrasher_0057_155488.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4313",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/4313.png",
+      "images": {
+        "test": "data/wb/074.Florida_Jay/Florida_Jay_0046_64488.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "714",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/714.png",
+      "images": {
+        "test": "data/wb/013.Bobolink/Bobolink_0040_9681.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1693",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/1693.png",
+      "images": {
+        "test": "data/wb/030.Fish_Crow/Fish_Crow_0047_26070.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9095",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/9095.png",
+      "images": {
+        "test": "data/wb/155.Warbling_Vireo/Warbling_Vireo_0089_158519.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10011",
+      "label": 0,
+      "group": "0-0",
+      "mask": "data/bird_masks/10011.png",
+      "images": {
+        "test": "data/wb/171.Myrtle_Warbler/Myrtle_Warbler_0086_166926.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8883",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/8883.png",
+      "images": {
+        "test": "data/wb/152.Blue_headed_Vireo/Blue_Headed_Vireo_0118_156193.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2368",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2368.png",
+      "images": {
+        "test": "data/wb/042.Vermilion_Flycatcher/Vermilion_Flycatcher_0024_42506.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11275",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11275.png",
+      "images": {
+        "test": "data/wb/192.Downy_Woodpecker/Downy_Woodpecker_0001_184484.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6497",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6497.png",
+      "images": {
+        "test": "data/wb/111.Loggerhead_Shrike/Loggerhead_Shrike_0017_104864.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1796",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/1796.png",
+      "images": {
+        "test": "data/wb/032.Mangrove_Cuckoo/Mangrove_Cuckoo_0001_794601.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "958",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/958.png",
+      "images": {
+        "test": "data/wb/018.Spotted_Catbird/Spotted_Catbird_0033_796805.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "447",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/447.png",
+      "images": {
+        "test": "data/wb/009.Brewer_Blackbird/Brewer_Blackbird_0137_2680.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11128",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11128.png",
+      "images": {
+        "test": "data/wb/189.Red_bellied_Woodpecker/Red_Bellied_Woodpecker_0007_182242.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1419",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/1419.png",
+      "images": {
+        "test": "data/wb/026.Bronzed_Cowbird/Bronzed_Cowbird_0022_796221.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6509",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6509.png",
+      "images": {
+        "test": "data/wb/112.Great_Grey_Shrike/Great_Grey_Shrike_0068_797060.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1041",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/1041.png",
+      "images": {
+        "test": "data/wb/019.Gray_Catbird/Gray_Catbird_0105_20864.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9282",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/9282.png",
+      "images": {
+        "test": "data/wb/158.Bay_breasted_Warbler/Bay_Breasted_Warbler_0042_797160.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4527",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/4527.png",
+      "images": {
+        "test": "data/wb/078.Gray_Kingbird/Gray_Kingbird_0043_795032.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5984",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/5984.png",
+      "images": {
+        "test": "data/wb/103.Sayornis/Sayornis_0105_98853.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11463",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11463.png",
+      "images": {
+        "test": "data/wb/195.Carolina_Wren/Carolina_Wren_0119_186153.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6522",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6522.png",
+      "images": {
+        "test": "data/wb/112.Great_Grey_Shrike/Great_Grey_Shrike_0010_797023.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1211",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/1211.png",
+      "images": {
+        "test": "data/wb/022.Chuck_will_Widow/Chuck_Will_Widow_0042_796983.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9756",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/9756.png",
+      "images": {
+        "test": "data/wb/166.Golden_winged_Warbler/Golden_Winged_Warbler_0031_794840.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2294",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2294.png",
+      "images": {
+        "test": "data/wb/041.Scissor_tailed_Flycatcher/Scissor_Tailed_Flycatcher_0059_41998.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4464",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/4464.png",
+      "images": {
+        "test": "data/wb/077.Tropical_Kingbird/Tropical_Kingbird_0027_69735.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7739",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7739.png",
+      "images": {
+        "test": "data/wb/132.White_crowned_Sparrow/White_Crowned_Sparrow_0071_127922.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2186",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2186.png",
+      "images": {
+        "test": "data/wb/039.Least_Flycatcher/Least_Flycatcher_0009_30303.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6561",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6561.png",
+      "images": {
+        "test": "data/wb/112.Great_Grey_Shrike/Great_Grey_Shrike_0091_797054.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9842",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/9842.png",
+      "images": {
+        "test": "data/wb/168.Kentucky_Warbler/Kentucky_Warbler_0044_165436.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5551",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/5551.png",
+      "images": {
+        "test": "data/wb/095.Baltimore_Oriole/Baltimore_Oriole_0109_87398.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7026",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7026.png",
+      "images": {
+        "test": "data/wb/120.Fox_Sparrow/Fox_Sparrow_0094_114634.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7351",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7351.png",
+      "images": {
+        "test": "data/wb/126.Nelson_Sharp_tailed_Sparrow/Nelson_Sharp_Tailed_Sparrow_0016_118077.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4359",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/4359.png",
+      "images": {
+        "test": "data/wb/075.Green_Jay/Green_Jay_0098_65857.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6051",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6051.png",
+      "images": {
+        "test": "data/wb/104.American_Pipit/American_Pipit_0007_99808.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10268",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/10268.png",
+      "images": {
+        "test": "data/wb/175.Pine_Warbler/Pine_Warbler_0133_171641.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7135",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7135.png",
+      "images": {
+        "test": "data/wb/122.Harris_Sparrow/Harris_Sparrow_0070_116400.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6679",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6679.png",
+      "images": {
+        "test": "data/wb/115.Brewer_Sparrow/Brewer_Sparrow_0007_796700.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1011",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/1011.png",
+      "images": {
+        "test": "data/wb/019.Gray_Catbird/Gray_Catbird_0028_20598.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7999",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7999.png",
+      "images": {
+        "test": "data/wb/137.Cliff_Swallow/Cliff_Swallow_0013_133169.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5520",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/5520.png",
+      "images": {
+        "test": "data/wb/095.Baltimore_Oriole/Baltimore_Oriole_0076_89705.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2285",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2285.png",
+      "images": {
+        "test": "data/wb/040.Olive_sided_Flycatcher/Olive_Sided_Flycatcher_0057_796898.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10055",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/10055.png",
+      "images": {
+        "test": "data/wb/171.Myrtle_Warbler/Myrtle_Warbler_0032_166847.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1694",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/1694.png",
+      "images": {
+        "test": "data/wb/030.Fish_Crow/Fish_Crow_0037_26071.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7344",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7344.png",
+      "images": {
+        "test": "data/wb/126.Nelson_Sharp_tailed_Sparrow/Nelson_Sharp_Tailed_Sparrow_0054_796936.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2328",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2328.png",
+      "images": {
+        "test": "data/wb/041.Scissor_tailed_Flycatcher/Scissor_Tailed_Flycatcher_0004_41643.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9378",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/9378.png",
+      "images": {
+        "test": "data/wb/160.Black_throated_Blue_Warbler/Black_Throated_Blue_Warbler_0100_161622.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1946",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/1946.png",
+      "images": {
+        "test": "data/wb/035.Purple_Finch/Purple_Finch_0002_27266.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2796",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2796.png",
+      "images": {
+        "test": "data/wb/049.Boat_tailed_Grackle/Boat_Tailed_Grackle_0024_33393.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5410",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/5410.png",
+      "images": {
+        "test": "data/wb/093.Clark_Nutcracker/Clark_Nutcracker_0024_85718.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5739",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/5739.png",
+      "images": {
+        "test": "data/wb/098.Scott_Oriole/Scott_Oriole_0084_795860.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5435",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/5435.png",
+      "images": {
+        "test": "data/wb/093.Clark_Nutcracker/Clark_Nutcracker_0116_84807.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10521",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/10521.png",
+      "images": {
+        "test": "data/wb/179.Tennessee_Warbler/Tennessee_Warbler_0070_174962.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7428",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7428.png",
+      "images": {
+        "test": "data/wb/127.Savannah_Sparrow/Savannah_Sparrow_0135_119620.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10296",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/10296.png",
+      "images": {
+        "test": "data/wb/175.Pine_Warbler/Pine_Warbler_0103_171922.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11526",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11526.png",
+      "images": {
+        "test": "data/wb/196.House_Wren/House_Wren_0137_187273.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7115",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7115.png",
+      "images": {
+        "test": "data/wb/122.Harris_Sparrow/Harris_Sparrow_0083_116588.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11768",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11768.png",
+      "images": {
+        "test": "data/wb/200.Common_Yellowthroat/Common_Yellowthroat_0066_190646.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2104",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2104.png",
+      "images": {
+        "test": "data/wb/037.Acadian_Flycatcher/Acadian_Flycatcher_0005_29157.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7119",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7119.png",
+      "images": {
+        "test": "data/wb/122.Harris_Sparrow/Harris_Sparrow_0059_116608.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "618",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/618.png",
+      "images": {
+        "test": "data/wb/012.Yellow_headed_Blackbird/Yellow_Headed_Blackbird_0088_8257.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11756",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11756.png",
+      "images": {
+        "test": "data/wb/200.Common_Yellowthroat/Common_Yellowthroat_0031_190582.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10133",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/10133.png",
+      "images": {
+        "test": "data/wb/173.Orange_crowned_Warbler/Orange_Crowned_Warbler_0078_167964.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9832",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/9832.png",
+      "images": {
+        "test": "data/wb/168.Kentucky_Warbler/Kentucky_Warbler_0076_795907.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11563",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11563.png",
+      "images": {
+        "test": "data/wb/197.Marsh_Wren/Marsh_Wren_0099_188579.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4913",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/4913.png",
+      "images": {
+        "test": "data/wb/085.Horned_Lark/Horned_Lark_0033_74344.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "936",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/936.png",
+      "images": {
+        "test": "data/wb/017.Cardinal/Cardinal_0018_17071.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7782",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7782.png",
+      "images": {
+        "test": "data/wb/133.White_throated_Sparrow/White_Throated_Sparrow_0110_128838.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10824",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/10824.png",
+      "images": {
+        "test": "data/wb/184.Louisiana_Waterthrush/Louisiana_Waterthrush_0055_795280.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5615",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/5615.png",
+      "images": {
+        "test": "data/wb/096.Hooded_Oriole/Hooded_Oriole_0004_91057.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11519",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11519.png",
+      "images": {
+        "test": "data/wb/196.House_Wren/House_Wren_0110_187111.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "896",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/896.png",
+      "images": {
+        "test": "data/wb/017.Cardinal/Cardinal_0038_19203.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2431",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2431.png",
+      "images": {
+        "test": "data/wb/043.Yellow_bellied_Flycatcher/Yellow_Bellied_Flycatcher_0025_795484.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7505",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7505.png",
+      "images": {
+        "test": "data/wb/128.Seaside_Sparrow/Seaside_Sparrow_0019_120826.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "9482",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/9482.png",
+      "images": {
+        "test": "data/wb/162.Canada_Warbler/Canada_Warbler_0103_162339.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10463",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/10463.png",
+      "images": {
+        "test": "data/wb/178.Swainson_Warbler/Swainson_Warbler_0031_174696.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3881",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/3881.png",
+      "images": {
+        "test": "data/wb/067.Anna_Hummingbird/Anna_Hummingbird_0059_56674.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11043",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11043.png",
+      "images": {
+        "test": "data/wb/188.Pileated_Woodpecker/Pileated_Woodpecker_0073_180345.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8743",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/8743.png",
+      "images": {
+        "test": "data/wb/149.Brown_Thrasher/Brown_Thrasher_0073_155376.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7560",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7560.png",
+      "images": {
+        "test": "data/wb/129.Song_Sparrow/Song_Sparrow_0034_121255.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2415",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2415.png",
+      "images": {
+        "test": "data/wb/043.Yellow_bellied_Flycatcher/Yellow_Bellied_Flycatcher_0040_795465.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4543",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/4543.png",
+      "images": {
+        "test": "data/wb/078.Gray_Kingbird/Gray_Kingbird_0013_70135.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11205",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11205.png",
+      "images": {
+        "test": "data/wb/191.Red_headed_Woodpecker/Red_Headed_Woodpecker_0086_182715.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10454",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/10454.png",
+      "images": {
+        "test": "data/wb/178.Swainson_Warbler/Swainson_Warbler_0033_794856.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "472",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/472.png",
+      "images": {
+        "test": "data/wb/009.Brewer_Blackbird/Brewer_Blackbird_0038_2294.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8691",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/8691.png",
+      "images": {
+        "test": "data/wb/148.Green_tailed_Towhee/Green_Tailed_Towhee_0014_797415.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4791",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/4791.png",
+      "images": {
+        "test": "data/wb/082.Ringed_Kingfisher/Ringed_Kingfisher_0018_72957.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8802",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/8802.png",
+      "images": {
+        "test": "data/wb/150.Sage_Thrasher/Sage_Thrasher_0064_155531.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3090",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/3090.png",
+      "images": {
+        "test": "data/wb/054.Blue_Grosbeak/Blue_Grosbeak_0075_36963.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7246",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7246.png",
+      "images": {
+        "test": "data/wb/124.Le_Conte_Sparrow/Le_Conte_Sparrow_0066_795206.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11314",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11314.png",
+      "images": {
+        "test": "data/wb/193.Bewick_Wren/Bewick_Wren_0060_185366.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6504",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6504.png",
+      "images": {
+        "test": "data/wb/112.Great_Grey_Shrike/Great_Grey_Shrike_0048_106754.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5455",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/5455.png",
+      "images": {
+        "test": "data/wb/094.White_breasted_Nuthatch/White_Breasted_Nuthatch_0018_85937.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "7292",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/7292.png",
+      "images": {
+        "test": "data/wb/125.Lincoln_Sparrow/Lincoln_Sparrow_0035_117383.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11016",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11016.png",
+      "images": {
+        "test": "data/wb/188.Pileated_Woodpecker/Pileated_Woodpecker_0012_179976.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2330",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/2330.png",
+      "images": {
+        "test": "data/wb/041.Scissor_tailed_Flycatcher/Scissor_Tailed_Flycatcher_0060_41655.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10293",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/10293.png",
+      "images": {
+        "test": "data/wb/175.Pine_Warbler/Pine_Warbler_0136_171382.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4785",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/4785.png",
+      "images": {
+        "test": "data/wb/082.Ringed_Kingfisher/Ringed_Kingfisher_0102_72941.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "11459",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/11459.png",
+      "images": {
+        "test": "data/wb/195.Carolina_Wren/Carolina_Wren_0005_186109.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3883",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/3883.png",
+      "images": {
+        "test": "data/wb/067.Anna_Hummingbird/Anna_Hummingbird_0031_56709.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6012",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6012.png",
+      "images": {
+        "test": "data/wb/103.Sayornis/Sayornis_0047_98524.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4753",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/4753.png",
+      "images": {
+        "test": "data/wb/082.Ringed_Kingfisher/Ringed_Kingfisher_0087_72794.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6693",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6693.png",
+      "images": {
+        "test": "data/wb/115.Brewer_Sparrow/Brewer_Sparrow_0070_796717.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "850",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/850.png",
+      "images": {
+        "test": "data/wb/016.Painted_Bunting/Painted_Bunting_0054_16711.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4622",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/4622.png",
+      "images": {
+        "test": "data/wb/080.Green_Kingfisher/Green_Kingfisher_0043_71212.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6297",
+      "label": 0,
+      "group": "0-1",
+      "mask": "data/bird_masks/6297.png",
+      "images": {
+        "test": "data/wb/108.White_necked_Raven/White_Necked_Raven_0043_797363.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1266",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/1266.png",
+      "images": {
+        "test": "data/wb/023.Brandt_Cormorant/Brandt_Cormorant_0030_22926.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3771",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3771.png",
+      "images": {
+        "test": "data/wb/065.Slaty_backed_Gull/Slaty_Backed_Gull_0083_786386.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5238",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5238.png",
+      "images": {
+        "test": "data/wb/090.Red_breasted_Merganser/Red_Breasted_Merganser_0024_79483.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "52",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/52.png",
+      "images": {
+        "test": "data/wb/001.Black_footed_Albatross/Black_Footed_Albatross_0088_796133.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3593",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3593.png",
+      "images": {
+        "test": "data/wb/062.Herring_Gull/Herring_Gull_0076_47497.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3399",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3399.png",
+      "images": {
+        "test": "data/wb/059.California_Gull/California_Gull_0089_40716.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "286",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/286.png",
+      "images": {
+        "test": "data/wb/006.Least_Auklet/Least_Auklet_0014_1901.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8246",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8246.png",
+      "images": {
+        "test": "data/wb/141.Artic_Tern/Artic_Tern_0102_141453.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8347",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8347.png",
+      "images": {
+        "test": "data/wb/143.Caspian_Tern/Caspian_Tern_0115_145927.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2908",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2908.png",
+      "images": {
+        "test": "data/wb/051.Horned_Grebe/Horned_Grebe_0067_34654.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "101",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/101.png",
+      "images": {
+        "test": "data/wb/002.Laysan_Albatross/Laysan_Albatross_0012_696.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3642",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3642.png",
+      "images": {
+        "test": "data/wb/063.Ivory_Gull/Ivory_Gull_0114_49535.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "87",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/87.png",
+      "images": {
+        "test": "data/wb/002.Laysan_Albatross/Laysan_Albatross_0035_876.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3522",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3522.png",
+      "images": {
+        "test": "data/wb/061.Heermann_Gull/Heermann_Gull_0090_45834.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2902",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2902.png",
+      "images": {
+        "test": "data/wb/051.Horned_Grebe/Horned_Grebe_0045_34859.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1159",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/1159.png",
+      "images": {
+        "test": "data/wb/021.Eastern_Towhee/Eastern_Towhee_0022_22279.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2475",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2475.png",
+      "images": {
+        "test": "data/wb/044.Frigatebird/Frigatebird_0122_43549.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4181",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/4181.png",
+      "images": {
+        "test": "data/wb/072.Pomarine_Jaeger/Pomarine_Jaeger_0073_795800.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3592",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3592.png",
+      "images": {
+        "test": "data/wb/062.Herring_Gull/Herring_Gull_0055_47994.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3393",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3393.png",
+      "images": {
+        "test": "data/wb/059.California_Gull/California_Gull_0028_40666.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "12",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/12.png",
+      "images": {
+        "test": "data/wb/001.Black_footed_Albatross/Black_Footed_Albatross_0086_796062.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5884",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5884.png",
+      "images": {
+        "test": "data/wb/101.White_Pelican/White_Pelican_0036_96863.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2851",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2851.png",
+      "images": {
+        "test": "data/wb/050.Eared_Grebe/Eared_Grebe_0042_34132.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2570",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2570.png",
+      "images": {
+        "test": "data/wb/045.Northern_Fulmar/Northern_Fulmar_0027_43705.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2906",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2906.png",
+      "images": {
+        "test": "data/wb/051.Horned_Grebe/Horned_Grebe_0051_35143.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8317",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8317.png",
+      "images": {
+        "test": "data/wb/142.Black_Tern/Black_Tern_0032_144029.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3798",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3798.png",
+      "images": {
+        "test": "data/wb/066.Western_Gull/Western_Gull_0070_54978.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4179",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/4179.png",
+      "images": {
+        "test": "data/wb/072.Pomarine_Jaeger/Pomarine_Jaeger_0028_795797.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5071",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5071.png",
+      "images": {
+        "test": "data/wb/087.Mallard/Mallard_0045_77129.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8311",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8311.png",
+      "images": {
+        "test": "data/wb/142.Black_Tern/Black_Tern_0025_144503.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4973",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/4973.png",
+      "images": {
+        "test": "data/wb/086.Pacific_Loon/Pacific_Loon_0027_75542.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8254",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8254.png",
+      "images": {
+        "test": "data/wb/141.Artic_Tern/Artic_Tern_0117_143394.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8467",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8467.png",
+      "images": {
+        "test": "data/wb/145.Elegant_Tern/Elegant_Tern_0077_150548.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "405",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/405.png",
+      "images": {
+        "test": "data/wb/008.Rhinoceros_Auklet/Rhinoceros_Auklet_0046_797532.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5010",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5010.png",
+      "images": {
+        "test": "data/wb/086.Pacific_Loon/Pacific_Loon_0003_75442.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "298",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/298.png",
+      "images": {
+        "test": "data/wb/006.Least_Auklet/Least_Auklet_0039_795081.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5936",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5936.png",
+      "images": {
+        "test": "data/wb/102.Western_Wood_Pewee/Western_Wood_Pewee_0010_98204.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8505",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8505.png",
+      "images": {
+        "test": "data/wb/145.Elegant_Tern/Elegant_Tern_0005_150708.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4108",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/4108.png",
+      "images": {
+        "test": "data/wb/071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0020_61084.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3012",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3012.png",
+      "images": {
+        "test": "data/wb/053.Western_Grebe/Western_Grebe_0064_36613.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8260",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8260.png",
+      "images": {
+        "test": "data/wb/141.Artic_Tern/Artic_Tern_0142_142078.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8352",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8352.png",
+      "images": {
+        "test": "data/wb/143.Caspian_Tern/Caspian_Tern_0079_145777.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "365",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/365.png",
+      "images": {
+        "test": "data/wb/007.Parakeet_Auklet/Parakeet_Auklet_0075_795981.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3455",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3455.png",
+      "images": {
+        "test": "data/wb/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0116_45236.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "337",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/337.png",
+      "images": {
+        "test": "data/wb/007.Parakeet_Auklet/Parakeet_Auklet_0058_795942.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8507",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8507.png",
+      "images": {
+        "test": "data/wb/145.Elegant_Tern/Elegant_Tern_0036_150972.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2847",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2847.png",
+      "images": {
+        "test": "data/wb/050.Eared_Grebe/Eared_Grebe_0084_34364.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1382",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/1382.png",
+      "images": {
+        "test": "data/wb/025.Pelagic_Cormorant/Pelagic_Cormorant_0030_23732.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2909",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2909.png",
+      "images": {
+        "test": "data/wb/051.Horned_Grebe/Horned_Grebe_0005_34657.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "34",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/34.png",
+      "images": {
+        "test": "data/wb/001.Black_footed_Albatross/Black_Footed_Albatross_0076_417.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2952",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2952.png",
+      "images": {
+        "test": "data/wb/052.Pied_billed_Grebe/Pied_Billed_Grebe_0037_35598.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5025",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5025.png",
+      "images": {
+        "test": "data/wb/086.Pacific_Loon/Pacific_Loon_0002_75775.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8508",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8508.png",
+      "images": {
+        "test": "data/wb/145.Elegant_Tern/Elegant_Tern_0039_150944.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2548",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2548.png",
+      "images": {
+        "test": "data/wb/045.Northern_Fulmar/Northern_Fulmar_0097_43865.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4102",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/4102.png",
+      "images": {
+        "test": "data/wb/071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0036_797076.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5078",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5078.png",
+      "images": {
+        "test": "data/wb/087.Mallard/Mallard_0046_76165.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2628",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2628.png",
+      "images": {
+        "test": "data/wb/046.Gadwall/Gadwall_0010_31158.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2603",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2603.png",
+      "images": {
+        "test": "data/wb/046.Gadwall/Gadwall_0004_31669.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "422",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/422.png",
+      "images": {
+        "test": "data/wb/008.Rhinoceros_Auklet/Rhinoceros_Auklet_0022_2170.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8634",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8634.png",
+      "images": {
+        "test": "data/wb/147.Least_Tern/Least_Tern_0107_154015.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5855",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5855.png",
+      "images": {
+        "test": "data/wb/100.Brown_Pelican/Brown_Pelican_0049_94598.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8249",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8249.png",
+      "images": {
+        "test": "data/wb/141.Artic_Tern/Artic_Tern_0023_140898.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8617",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8617.png",
+      "images": {
+        "test": "data/wb/147.Least_Tern/Least_Tern_0111_153308.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5813",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5813.png",
+      "images": {
+        "test": "data/wb/100.Brown_Pelican/Brown_Pelican_0110_93622.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8360",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8360.png",
+      "images": {
+        "test": "data/wb/143.Caspian_Tern/Caspian_Tern_0041_144964.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5077",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5077.png",
+      "images": {
+        "test": "data/wb/087.Mallard/Mallard_0006_77171.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3321",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3321.png",
+      "images": {
+        "test": "data/wb/058.Pigeon_Guillemot/Pigeon_Guillemot_0003_39986.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "92",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/92.png",
+      "images": {
+        "test": "data/wb/002.Laysan_Albatross/Laysan_Albatross_0058_637.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8531",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8531.png",
+      "images": {
+        "test": "data/wb/146.Forsters_Tern/Forsters_Tern_0043_151332.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1301",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/1301.png",
+      "images": {
+        "test": "data/wb/024.Red_faced_Cormorant/Red_Faced_Cormorant_0013_796278.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3557",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3557.png",
+      "images": {
+        "test": "data/wb/062.Herring_Gull/Herring_Gull_0078_48718.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1284",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/1284.png",
+      "images": {
+        "test": "data/wb/023.Brandt_Cormorant/Brandt_Cormorant_0071_23007.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2967",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2967.png",
+      "images": {
+        "test": "data/wb/052.Pied_billed_Grebe/Pied_Billed_Grebe_0004_35808.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "371",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/371.png",
+      "images": {
+        "test": "data/wb/007.Parakeet_Auklet/Parakeet_Auklet_0034_795994.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8284",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8284.png",
+      "images": {
+        "test": "data/wb/142.Black_Tern/Black_Tern_0017_143876.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "387",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/387.png",
+      "images": {
+        "test": "data/wb/008.Rhinoceros_Auklet/Rhinoceros_Auklet_0040_797503.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3788",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3788.png",
+      "images": {
+        "test": "data/wb/066.Western_Gull/Western_Gull_0110_53861.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8388",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8388.png",
+      "images": {
+        "test": "data/wb/143.Caspian_Tern/Caspian_Tern_0016_145314.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4089",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/4089.png",
+      "images": {
+        "test": "data/wb/071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0055_61046.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8253",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8253.png",
+      "images": {
+        "test": "data/wb/141.Artic_Tern/Artic_Tern_0034_142022.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8594",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8594.png",
+      "images": {
+        "test": "data/wb/147.Least_Tern/Least_Tern_0116_153715.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1285",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/1285.png",
+      "images": {
+        "test": "data/wb/023.Brandt_Cormorant/Brandt_Cormorant_0084_23265.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8383",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/8383.png",
+      "images": {
+        "test": "data/wb/143.Caspian_Tern/Caspian_Tern_0068_146615.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4967",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/4967.png",
+      "images": {
+        "test": "data/wb/086.Pacific_Loon/Pacific_Loon_0048_75524.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3064",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3064.png",
+      "images": {
+        "test": "data/wb/053.Western_Grebe/Western_Grebe_0042_36035.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4903",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/4903.png",
+      "images": {
+        "test": "data/wb/084.Red_legged_Kittiwake/Red_Legged_Kittiwake_0003_795389.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2982",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2982.png",
+      "images": {
+        "test": "data/wb/052.Pied_billed_Grebe/Pied_Billed_Grebe_0067_35465.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "330",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/330.png",
+      "images": {
+        "test": "data/wb/007.Parakeet_Auklet/Parakeet_Auklet_0030_795930.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2551",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/2551.png",
+      "images": {
+        "test": "data/wb/045.Northern_Fulmar/Northern_Fulmar_0012_44131.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3436",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3436.png",
+      "images": {
+        "test": "data/wb/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0102_44579.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3478",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3478.png",
+      "images": {
+        "test": "data/wb/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0053_44881.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5253",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5253.png",
+      "images": {
+        "test": "data/wb/090.Red_breasted_Merganser/Red_Breasted_Merganser_0083_79562.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5218",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/5218.png",
+      "images": {
+        "test": "data/wb/090.Red_breasted_Merganser/Red_Breasted_Merganser_0052_79178.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1118",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/1118.png",
+      "images": {
+        "test": "data/wb/021.Eastern_Towhee/Eastern_Towhee_0110_22549.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3666",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3666.png",
+      "images": {
+        "test": "data/wb/063.Ivory_Gull/Ivory_Gull_0064_49406.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "163",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/163.png",
+      "images": {
+        "test": "data/wb/003.Sooty_Albatross/Sooty_Albatross_0065_796367.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3328",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3328.png",
+      "images": {
+        "test": "data/wb/058.Pigeon_Guillemot/Pigeon_Guillemot_0023_39829.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3829",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/3829.png",
+      "images": {
+        "test": "data/wb/066.Western_Gull/Western_Gull_0071_54207.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4979",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/4979.png",
+      "images": {
+        "test": "data/wb/086.Pacific_Loon/Pacific_Loon_0041_75782.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1342",
+      "label": 1,
+      "group": "1-0",
+      "mask": "data/bird_masks/1342.png",
+      "images": {
+        "test": "data/wb/024.Red_faced_Cormorant/Red_Faced_Cormorant_0023_796328.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3370",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3370.png",
+      "images": {
+        "test": "data/wb/059.California_Gull/California_Gull_0067_40973.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2619",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2619.png",
+      "images": {
+        "test": "data/wb/046.Gadwall/Gadwall_0085_31171.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1235",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1235.png",
+      "images": {
+        "test": "data/wb/023.Brandt_Cormorant/Brandt_Cormorant_0092_23061.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2898",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2898.png",
+      "images": {
+        "test": "data/wb/051.Horned_Grebe/Horned_Grebe_0057_34590.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1321",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1321.png",
+      "images": {
+        "test": "data/wb/024.Red_faced_Cormorant/Red_Faced_Cormorant_0058_796315.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8465",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8465.png",
+      "images": {
+        "test": "data/wb/145.Elegant_Tern/Elegant_Tern_0080_150538.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2609",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2609.png",
+      "images": {
+        "test": "data/wb/046.Gadwall/Gadwall_0014_31570.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8590",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8590.png",
+      "images": {
+        "test": "data/wb/147.Least_Tern/Least_Tern_0007_153661.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8630",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8630.png",
+      "images": {
+        "test": "data/wb/147.Least_Tern/Least_Tern_0041_153470.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5074",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5074.png",
+      "images": {
+        "test": "data/wb/087.Mallard/Mallard_0087_77499.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5959",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5959.png",
+      "images": {
+        "test": "data/wb/102.Western_Wood_Pewee/Western_Wood_Pewee_0050_98241.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3475",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3475.png",
+      "images": {
+        "test": "data/wb/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0111_44856.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "94",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/94.png",
+      "images": {
+        "test": "data/wb/002.Laysan_Albatross/Laysan_Albatross_0033_658.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8262",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8262.png",
+      "images": {
+        "test": "data/wb/141.Artic_Tern/Artic_Tern_0083_141579.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2572",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2572.png",
+      "images": {
+        "test": "data/wb/045.Northern_Fulmar/Northern_Fulmar_0037_43712.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1162",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1162.png",
+      "images": {
+        "test": "data/wb/021.Eastern_Towhee/Eastern_Towhee_0001_22314.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1262",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1262.png",
+      "images": {
+        "test": "data/wb/023.Brandt_Cormorant/Brandt_Cormorant_0026_22913.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "178",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/178.png",
+      "images": {
+        "test": "data/wb/003.Sooty_Albatross/Sooty_Albatross_0013_796402.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8424",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8424.png",
+      "images": {
+        "test": "data/wb/144.Common_Tern/Common_Tern_0027_150113.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4996",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/4996.png",
+      "images": {
+        "test": "data/wb/086.Pacific_Loon/Pacific_Loon_0042_75385.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3372",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3372.png",
+      "images": {
+        "test": "data/wb/059.California_Gull/California_Gull_0102_40986.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "277",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/277.png",
+      "images": {
+        "test": "data/wb/005.Crested_Auklet/Crested_Auklet_0070_785261.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8338",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8338.png",
+      "images": {
+        "test": "data/wb/142.Black_Tern/Black_Tern_0034_144106.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2984",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2984.png",
+      "images": {
+        "test": "data/wb/052.Pied_billed_Grebe/Pied_Billed_Grebe_0049_35980.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3001",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3001.png",
+      "images": {
+        "test": "data/wb/052.Pied_billed_Grebe/Pied_Billed_Grebe_0091_35276.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5216",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5216.png",
+      "images": {
+        "test": "data/wb/090.Red_breasted_Merganser/Red_Breasted_Merganser_0012_79425.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3386",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3386.png",
+      "images": {
+        "test": "data/wb/059.California_Gull/California_Gull_0027_41083.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8399",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8399.png",
+      "images": {
+        "test": "data/wb/143.Caspian_Tern/Caspian_Tern_0014_145640.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5118",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5118.png",
+      "images": {
+        "test": "data/wb/088.Western_Meadowlark/Western_Meadowlark_0033_78312.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "6197",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/6197.png",
+      "images": {
+        "test": "data/wb/106.Horned_Puffin/Horned_Puffin_0019_101063.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5141",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5141.png",
+      "images": {
+        "test": "data/wb/088.Western_Meadowlark/Western_Meadowlark_0076_77811.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3446",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3446.png",
+      "images": {
+        "test": "data/wb/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0066_44669.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2874",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2874.png",
+      "images": {
+        "test": "data/wb/050.Eared_Grebe/Eared_Grebe_0080_34223.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "103",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/103.png",
+      "images": {
+        "test": "data/wb/002.Laysan_Albatross/Laysan_Albatross_0037_699.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5098",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5098.png",
+      "images": {
+        "test": "data/wb/088.Western_Meadowlark/Western_Meadowlark_0086_78636.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3511",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3511.png",
+      "images": {
+        "test": "data/wb/061.Heermann_Gull/Heermann_Gull_0013_45771.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1170",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1170.png",
+      "images": {
+        "test": "data/wb/021.Eastern_Towhee/Eastern_Towhee_0014_22367.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "93",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/93.png",
+      "images": {
+        "test": "data/wb/002.Laysan_Albatross/Laysan_Albatross_0028_643.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5838",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5838.png",
+      "images": {
+        "test": "data/wb/100.Brown_Pelican/Brown_Pelican_0059_94504.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2936",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2936.png",
+      "images": {
+        "test": "data/wb/051.Horned_Grebe/Horned_Grebe_0064_35015.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5178",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5178.png",
+      "images": {
+        "test": "data/wb/089.Hooded_Merganser/Hooded_Merganser_0002_796781.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3313",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3313.png",
+      "images": {
+        "test": "data/wb/058.Pigeon_Guillemot/Pigeon_Guillemot_0062_39853.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2491",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2491.png",
+      "images": {
+        "test": "data/wb/044.Frigatebird/Frigatebird_0023_43110.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5005",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5005.png",
+      "images": {
+        "test": "data/wb/086.Pacific_Loon/Pacific_Loon_0008_75428.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3622",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3622.png",
+      "images": {
+        "test": "data/wb/063.Ivory_Gull/Ivory_Gull_0118_49191.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8537",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8537.png",
+      "images": {
+        "test": "data/wb/146.Forsters_Tern/Forsters_Tern_0071_152142.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "10",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/10.png",
+      "images": {
+        "test": "data/wb/001.Black_footed_Albatross/Black_Footed_Albatross_0025_796057.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4084",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/4084.png",
+      "images": {
+        "test": "data/wb/071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0019_60970.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3821",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3821.png",
+      "images": {
+        "test": "data/wb/066.Western_Gull/Western_Gull_0024_53631.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5889",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5889.png",
+      "images": {
+        "test": "data/wb/101.White_Pelican/White_Pelican_0046_96888.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5949",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5949.png",
+      "images": {
+        "test": "data/wb/102.Western_Wood_Pewee/Western_Wood_Pewee_0043_795053.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1350",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1350.png",
+      "images": {
+        "test": "data/wb/025.Pelagic_Cormorant/Pelagic_Cormorant_0063_23515.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "85",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/85.png",
+      "images": {
+        "test": "data/wb/002.Laysan_Albatross/Laysan_Albatross_0017_614.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3699",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3699.png",
+      "images": {
+        "test": "data/wb/064.Ring_billed_Gull/Ring_Billed_Gull_0083_51407.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3603",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3603.png",
+      "images": {
+        "test": "data/wb/062.Herring_Gull/Herring_Gull_0093_46029.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3444",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3444.png",
+      "images": {
+        "test": "data/wb/060.Glaucous_winged_Gull/Glaucous_Winged_Gull_0056_44658.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8396",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8396.png",
+      "images": {
+        "test": "data/wb/143.Caspian_Tern/Caspian_Tern_0054_145890.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5933",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5933.png",
+      "images": {
+        "test": "data/wb/102.Western_Wood_Pewee/Western_Wood_Pewee_0053_98186.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2957",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2957.png",
+      "images": {
+        "test": "data/wb/052.Pied_billed_Grebe/Pied_Billed_Grebe_0013_35882.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3411",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3411.png",
+      "images": {
+        "test": "data/wb/059.California_Gull/California_Gull_0123_41330.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3584",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3584.png",
+      "images": {
+        "test": "data/wb/062.Herring_Gull/Herring_Gull_0027_46389.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3831",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3831.png",
+      "images": {
+        "test": "data/wb/066.Western_Gull/Western_Gull_0011_53713.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3066",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3066.png",
+      "images": {
+        "test": "data/wb/053.Western_Grebe/Western_Grebe_0087_36570.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3808",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3808.png",
+      "images": {
+        "test": "data/wb/066.Western_Gull/Western_Gull_0069_53553.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "309",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/309.png",
+      "images": {
+        "test": "data/wb/006.Least_Auklet/Least_Auklet_0041_795107.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1160",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1160.png",
+      "images": {
+        "test": "data/wb/021.Eastern_Towhee/Eastern_Towhee_0080_22303.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "344",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/344.png",
+      "images": {
+        "test": "data/wb/007.Parakeet_Auklet/Parakeet_Auklet_0039_795955.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2632",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2632.png",
+      "images": {
+        "test": "data/wb/046.Gadwall/Gadwall_0065_31659.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2834",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2834.png",
+      "images": {
+        "test": "data/wb/050.Eared_Grebe/Eared_Grebe_0063_34054.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5146",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5146.png",
+      "images": {
+        "test": "data/wb/089.Hooded_Merganser/Hooded_Merganser_0056_79112.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5107",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5107.png",
+      "images": {
+        "test": "data/wb/088.Western_Meadowlark/Western_Meadowlark_0096_77901.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5805",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5805.png",
+      "images": {
+        "test": "data/wb/100.Brown_Pelican/Brown_Pelican_0127_93700.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1133",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1133.png",
+      "images": {
+        "test": "data/wb/021.Eastern_Towhee/Eastern_Towhee_0091_22629.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2577",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2577.png",
+      "images": {
+        "test": "data/wb/045.Northern_Fulmar/Northern_Fulmar_0042_43739.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2935",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2935.png",
+      "images": {
+        "test": "data/wb/051.Horned_Grebe/Horned_Grebe_0110_35012.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2503",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2503.png",
+      "images": {
+        "test": "data/wb/044.Frigatebird/Frigatebird_0058_43251.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5823",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5823.png",
+      "images": {
+        "test": "data/wb/100.Brown_Pelican/Brown_Pelican_0017_94383.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8342",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8342.png",
+      "images": {
+        "test": "data/wb/142.Black_Tern/Black_Tern_0105_144380.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4141",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/4141.png",
+      "images": {
+        "test": "data/wb/072.Pomarine_Jaeger/Pomarine_Jaeger_0034_61247.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4132",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/4132.png",
+      "images": {
+        "test": "data/wb/071.Long_tailed_Jaeger/Long_Tailed_Jaeger_0010_60895.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "373",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/373.png",
+      "images": {
+        "test": "data/wb/007.Parakeet_Auklet/Parakeet_Auklet_0070_795998.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1131",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1131.png",
+      "images": {
+        "test": "data/wb/021.Eastern_Towhee/Eastern_Towhee_0053_22623.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "391",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/391.png",
+      "images": {
+        "test": "data/wb/008.Rhinoceros_Auklet/Rhinoceros_Auklet_0051_797510.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4890",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/4890.png",
+      "images": {
+        "test": "data/wb/084.Red_legged_Kittiwake/Red_Legged_Kittiwake_0042_795457.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "1316",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/1316.png",
+      "images": {
+        "test": "data/wb/024.Red_faced_Cormorant/Red_Faced_Cormorant_0015_796307.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2830",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2830.png",
+      "images": {
+        "test": "data/wb/050.Eared_Grebe/Eared_Grebe_0036_34048.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5193",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5193.png",
+      "images": {
+        "test": "data/wb/089.Hooded_Merganser/Hooded_Merganser_0010_796785.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8463",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8463.png",
+      "images": {
+        "test": "data/wb/144.Common_Tern/Common_Tern_0012_148477.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5106",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5106.png",
+      "images": {
+        "test": "data/wb/088.Western_Meadowlark/Western_Meadowlark_0108_78155.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "4905",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/4905.png",
+      "images": {
+        "test": "data/wb/084.Red_legged_Kittiwake/Red_Legged_Kittiwake_0062_795434.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2648",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2648.png",
+      "images": {
+        "test": "data/wb/046.Gadwall/Gadwall_0027_30966.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3492",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3492.png",
+      "images": {
+        "test": "data/wb/061.Heermann_Gull/Heermann_Gull_0118_45626.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2974",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2974.png",
+      "images": {
+        "test": "data/wb/052.Pied_billed_Grebe/Pied_Billed_Grebe_0053_35262.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2613",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2613.png",
+      "images": {
+        "test": "data/wb/046.Gadwall/Gadwall_0009_31847.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "3537",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/3537.png",
+      "images": {
+        "test": "data/wb/061.Heermann_Gull/Heermann_Gull_0136_45416.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "112",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/112.png",
+      "images": {
+        "test": "data/wb/002.Laysan_Albatross/Laysan_Albatross_0021_737.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8285",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8285.png",
+      "images": {
+        "test": "data/wb/142.Black_Tern/Black_Tern_0006_144646.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "8468",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/8468.png",
+      "images": {
+        "test": "data/wb/145.Elegant_Tern/Elegant_Tern_0030_151067.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "2617",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/2617.png",
+      "images": {
+        "test": "data/wb/046.Gadwall/Gadwall_0047_31360.jpg"
+      },
+      "split": "test"
+    },
+    {
+      "id": "5897",
+      "label": 1,
+      "group": "1-1",
+      "mask": "data/bird_masks/5897.png",
+      "images": {
+        "test": "data/wb/101.White_Pelican/White_Pelican_0040_96026.jpg"
+      },
+      "split": "test"
+    }
+  ],
+  "mask_source": "LRASPP MobileNetV3 COCO VOC bird argmax"
+}

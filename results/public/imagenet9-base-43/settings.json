@@ -1,0 +1,79 @@
+{
+  "model": "sd2-community/stable-diffusion-2-1-base",
+  "revision": "4e63672c03103b6c636b8fb4119ba982469b2955",
+  "env": {
+    "python": "3.10.12",
+    "gpu": "NVIDIA RTX A5500",
+    "torch_cuda": "11.7",
+    "packages": {
+      "torch": "2.0.1",
+      "diffusers": "0.30.3",
+      "transformers": "4.44.2",
+      "huggingface-hub": "0.30.2",
+      "accelerate": "0.33.0",
+      "safetensors": "0.5.3",
+      "numpy": "1.26.1",
+      "pillow": "10.1.0"
+    }
+  },
+  "scheduler": {
+    "num_train_timesteps": 1000,
+    "beta_start": 0.00085,
+    "beta_end": 0.012,
+    "beta_schedule": "scaled_linear",
+    "trained_betas": null,
+    "variance_type": "fixed_small",
+    "clip_sample": false,
+    "prediction_type": "epsilon",
+    "thresholding": false,
+    "dynamic_thresholding_ratio": 0.995,
+    "clip_sample_range": 1.0,
+    "sample_max_value": 1.0,
+    "timestep_spacing": "leading",
+    "steps_offset": 1,
+    "rescale_betas_zero_snr": false,
+    "skip_prk_steps": true,
+    "set_alpha_to_one": false,
+    "_class_name": "DDPMScheduler",
+    "_diffusers_version": "0.10.0.dev0"
+  },
+  "steps": [
+    200,
+    500,
+    800
+  ],
+  "seed": 43,
+  "batch": 32,
+  "prompts": [
+    "a photo of a dog",
+    "a photo of a bird",
+    "a photo of a wheeled vehicle",
+    "a photo of a reptile",
+    "a photo of a carnivore",
+    "a photo of a insect",
+    "a photo of a musical instrument",
+    "a photo of a primate",
+    "a photo of a fish"
+  ],
+  "precision": "fp16 UNet, fp32 VAE",
+  "resolution": 512,
+  "manifest_sha256": "5986b5ecd0642efeebd513fe1435575085565fb2bc81813833d346241ee09d2e",
+  "configs": [
+    [
+      "base",
+      1.0,
+      "true"
+    ]
+  ],
+  "ids": [
+    "n02112137_06537",
+    "n01514668_14090",
+    "n03272562_46707",
+    "n01687978_16858",
+    "n02444819_29427",
+    "n02279972_06608",
+    "n04487394_30894",
+    "n02489166_20217",
+    "n02536864_46522"
+  ]
+}

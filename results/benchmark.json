@@ -1,0 +1,69 @@
+{
+  "rows": [
+    {
+      "batch": 1,
+      "seconds": 0.02596953883767128,
+      "samples_sec": 38.50665220706211,
+      "peak_allocated_bytes": 2851443712,
+      "peak_reserved_bytes": 3087007744
+    },
+    {
+      "batch": 2,
+      "seconds": 0.03940472602844238,
+      "samples_sec": 50.7553332195838,
+      "peak_allocated_bytes": 2958288384,
+      "peak_reserved_bytes": 3131047936
+    },
+    {
+      "batch": 4,
+      "seconds": 0.0654169850051403,
+      "samples_sec": 61.14619925827658,
+      "peak_allocated_bytes": 3044341760,
+      "peak_reserved_bytes": 3267362816
+    },
+    {
+      "batch": 8,
+      "seconds": 0.12062470093369485,
+      "samples_sec": 66.32140795439112,
+      "peak_allocated_bytes": 3316066816,
+      "peak_reserved_bytes": 3487563776
+    },
+    {
+      "batch": 16,
+      "seconds": 0.22332329750061036,
+      "samples_sec": 71.64501052540777,
+      "peak_allocated_bytes": 3861614080,
+      "peak_reserved_bytes": 4139778048
+    },
+    {
+      "batch": 32,
+      "seconds": 0.43245020881295204,
+      "samples_sec": 73.99695814192792,
+      "peak_allocated_bytes": 4952708608,
+      "peak_reserved_bytes": 5400166400
+    },
+    {
+      "batch": 64,
+      "seconds": 0.8672417424619198,
+      "samples_sec": 73.79718579771915,
+      "peak_allocated_bytes": 7134897664,
+      "peak_reserved_bytes": 7916748800
+    }
+  ],
+  "batch": 32,
+  "env": {
+    "python": "3.10.12",
+    "gpu": "NVIDIA RTX A5500",
+    "torch_cuda": "11.7",
+    "packages": {
+      "torch": "2.0.1",
+      "diffusers": "0.30.3",
+      "transformers": "4.44.2",
+      "huggingface-hub": "0.30.2",
+      "accelerate": "0.33.0",
+      "safetensors": "0.5.3",
+      "numpy": "1.26.1",
+      "pillow": "10.1.0"
+    }
+  }
+}

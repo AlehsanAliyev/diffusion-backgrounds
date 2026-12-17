@@ -1,0 +1,10 @@
+dataset,condition,attention_balanced,attention_bg,attention_fg,attention_standard,attention_w75,base_balanced,base_bg,base_fg,base_standard,base_w75,early_balanced,early_bg,early_fg,early_standard,early_w75
+imagenet9,mixed_rand,52.2,12.2,61.7,45.6,57.2,55.6,12.2,63.9,47.8,61.1,56.1,22.8,55.6,52.8,54.4
+imagenet9,mixed_same,51.1,20,61.7,49.4,57.8,55,20,63.9,48.3,59.4,61.1,17.8,60.6,56.1,60
+imagenet9,original,72.2,47.8,74.4,71.7,74.4,70,46.7,70.6,70.6,71.1,62.8,23.3,65.6,61.7,65
+imagenetb,BLiP-Caption,65.7,37.4,64.6,64.6,65.7,60.6,41.4,57.6,63.6,59.6,66.7,7.1,63.6,58.6,69.7
+imagenetb,Class-Name,75.8,79.8,65.7,85.9,68.7,72.7,80.8,60.6,82.8,63.6,67.7,13.1,70.7,56.6,69.7
+imagenetb,Texture,60.6,8.1,60.6,48.5,60.6,58.6,10.1,57.6,50.5,57.6,58.6,11.1,60.6,48.5,58.6
+imagenetb,color,65.7,20.2,65.7,61.6,66.7,66.7,16.2,66.7,60.6,67.7,56.6,9.1,56.6,49.5,55.6
+imagenetb,origin,68.7,53.5,63.6,72.7,65.7,63.6,54.5,63.6,65.7,62.6,60.6,8.1,62.6,62.6,63.6
+waterbirds,test,74.7,56.8,75.5,67.6,75.3,73.4,56.3,73.9,71.1,74.5,75.3,58.4,73.9,71.3,75.5
